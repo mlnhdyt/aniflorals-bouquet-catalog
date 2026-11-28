@@ -17,7 +17,8 @@ const TOKO = {
  "catatan": "Harga dapat berubah sewaktu-waktu mengikuti harga bahan. Mau warna lain atau isi berbeda? Chat saja, kami bantu sesuaikan.",
  "footer": "Aniflorals · Kalianyar, Kapas, Bojonegoro, Jawa Timur",
  "logo": "foto/logo.png",
- "hero": "foto/hero.jpg"
+ "hero": "foto/hero.jpg",
+ "catatanUkuran": "Setiap buket dirangkai dengan tangan, jadi ukurannya bisa sedikit berbeda dari foto. Sudut pengambilan foto juga memengaruhi kesan besar-kecilnya. Masih ragu? Tanyakan ke admin, kami bantu pilihkan."
 };
 
 const SIZE = [
@@ -181,6 +182,7 @@ const KATEGORI = [
      }
     ],
     "lain": [],
+    "ukuran": "Small – Medium",
     "tampil": true
    },
    {
@@ -240,6 +242,7 @@ const KATEGORI = [
      }
     ],
     "lain": [],
+    "ukuran": "Medium",
     "tampil": true
    },
    {
@@ -324,6 +327,7 @@ const KATEGORI = [
      }
     ],
     "lain": [],
+    "ukuran": "Medium – Large",
     "tampil": true
    },
    {
@@ -338,6 +342,7 @@ const KATEGORI = [
      }
     ],
     "lain": [],
+    "ukuran": "Large",
     "tampil": true
    },
    {
@@ -389,6 +394,7 @@ const KATEGORI = [
     "lain": [
      "Bentuk bulat dengan hiasan kupu-kupu. Harga sesuai ukuran."
     ],
+    "ukuran": "Medium",
     "tampil": true
    }
   ]
@@ -443,6 +449,7 @@ const KATEGORI = [
      }
     ],
     "lain": [],
+    "ukuran": "Tiny Mini – Mini",
     "tampil": true
    },
    {
@@ -477,6 +484,7 @@ const KATEGORI = [
      }
     ],
     "lain": [],
+    "ukuran": "Tiny Mini",
     "tampil": true
    }
   ]
@@ -556,6 +564,7 @@ const KATEGORI = [
      }
     ],
     "lain": [],
+    "ukuran": "Small",
     "tampil": true
    },
    {
@@ -625,6 +634,7 @@ const KATEGORI = [
      }
     ],
     "lain": [],
+    "ukuran": "Small – Medium",
     "tampil": true
    },
    {
@@ -684,6 +694,7 @@ const KATEGORI = [
      }
     ],
     "lain": [],
+    "ukuran": "Medium – Large",
     "tampil": true
    },
    {
@@ -715,6 +726,7 @@ const KATEGORI = [
     "lain": [
      "Juga tersedia: Majestic monarda large Rp 150.000"
     ],
+    "ukuran": "Large",
     "tampil": true
    }
   ]
@@ -749,6 +761,7 @@ const KATEGORI = [
      }
     ],
     "lain": [],
+    "ukuran": "Small – Medium",
     "tampil": true
    },
    {
@@ -808,6 +821,7 @@ const KATEGORI = [
      }
     ],
     "lain": [],
+    "ukuran": "Medium – Large",
     "tampil": true
    },
    {
@@ -832,6 +846,7 @@ const KATEGORI = [
      }
     ],
     "lain": [],
+    "ukuran": "Large",
     "tampil": true
    }
   ]
@@ -881,6 +896,7 @@ const KATEGORI = [
      }
     ],
     "lain": [],
+    "ukuran": "Small – Medium",
     "tampil": true
    },
    {
@@ -913,6 +929,7 @@ const KATEGORI = [
      "Juga tersedia: Cika boneka x bunga Rp 115.000",
      "Tina Silverqueen x boneka x bunga Rp 155.000"
     ],
+    "ukuran": "Medium",
     "tampil": true
    },
    {
@@ -947,6 +964,7 @@ const KATEGORI = [
      }
     ],
     "lain": [],
+    "ukuran": "Small – Medium",
     "tampil": true
    }
   ]
@@ -1018,6 +1036,7 @@ const KATEGORI = [
     "lain": [
      "Uang dari kamu atau dari kami, bebas pilih warna."
     ],
+    "ukuran": "Small – Large",
     "tampil": true
    }
   ]
@@ -1062,6 +1081,7 @@ const KATEGORI = [
      }
     ],
     "lain": [],
+    "ukuran": "Small – Large",
     "tampil": true
    }
   ]
@@ -1111,6 +1131,7 @@ const KATEGORI = [
      }
     ],
     "lain": [],
+    "ukuran": "Medium",
     "tampil": true
    }
   ]
@@ -1207,6 +1228,7 @@ const KATEGORI = [
     "lain": [
      "Info harga: mawar fresh 5 tangkai + peacock Rp 150.000; full mawar 10 tangkai Rp 165.000 (20 tangkai Rp 330.000); 100 tangkai mawar Rp 1.500.000 (wajib H-4)."
     ],
+    "ukuran": "Medium – Large",
     "tampil": true
    }
   ]
