@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aniflorals — Katalog Buket Bojonegoro</title>
-<meta name="description" content="Aniflorals, buket bunga artifisial, snack, boneka, money bouquet dan custom di Bojonegoro, Jawa Timur.">
+<meta name="description" content="Aniflorals, buket bunga artifisial, snack, boneka, money bouquet dan custom di Kalianyar, Kapas, Bojonegoro. Bisa order online via GrabExpress / GoSend.">
 <link rel="icon" href="foto/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,12 +16,15 @@ html{scroll-behavior:smooth}
 body{font-family:'Poppins',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;-webkit-text-size-adjust:100%}
 img{display:block;max-width:100%}
 a{color:inherit}
-header{background:linear-gradient(165deg,#fdeef3 0%,#fff6ef 100%);text-align:center;padding:32px 16px 26px;border-bottom:1px solid var(--line)}
+header{background:linear-gradient(165deg,#fdeef3 0%,#fff6ef 100%);text-align:center;padding:30px 16px 24px;border-bottom:1px solid var(--line)}
 header .logo{width:min(200px,52vw);margin:0 auto 6px}
-header .loc{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--rose)}
-header p{color:var(--mute);max-width:520px;margin:10px auto 18px;font-size:14px}
+header .loc{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--rose)}
+header p{color:var(--mute);max-width:520px;margin:10px auto 16px;font-size:14px}
 .btn{display:inline-block;background:var(--wa);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 22px;border-radius:999px;border:0;cursor:pointer}
 .btn:hover{filter:brightness(.95)}
+.soc{display:flex;justify-content:center;gap:10px;margin-top:14px;flex-wrap:wrap}
+.soc a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:13px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 13px}
+.soc svg{width:16px;height:16px}
 .tabs{position:sticky;top:0;z-index:20;background:rgba(255,250,246,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .tabs .main{display:flex;justify-content:center;gap:4px;padding:8px 12px 0}
 .tabs .main a{text-decoration:none;font-size:14px;font-weight:500;color:var(--mute);padding:8px 14px 10px;border-bottom:2.5px solid transparent}
@@ -30,22 +33,29 @@ header p{color:var(--mute);max-width:520px;margin:10px auto 18px;font-size:14px}
 .chips::-webkit-scrollbar{display:none}
 .chips a,.chips button{flex:none;white-space:nowrap;font:inherit;font-size:12.5px;color:var(--rose-d);text-decoration:none;background:var(--blush);padding:6px 13px;border-radius:999px;border:1px solid transparent;cursor:pointer}
 .chips button.on{background:var(--rose);color:#fff}
+.chips a.cat{background:none;padding:0;display:flex;flex-direction:column;align-items:center;gap:4px;width:70px;white-space:normal;text-align:center;font-size:11px;line-height:1.2}
+.chips a.cat span.ph{width:58px;height:58px;border-radius:50%;overflow:hidden;border:2px solid var(--rose);padding:2px;background:#fff;display:flex;align-items:center;justify-content:center;font-size:26px}
+.chips a.cat img{width:100%;height:100%;object-fit:cover;border-radius:50%}
 @media(min-width:760px){.chips{justify-content:center;flex-wrap:wrap}}
 main{max-width:1040px;margin:0 auto;padding:6px 16px 96px}
 .page{display:none}.page.on{display:block}
-section{padding-top:30px;scroll-margin-top:110px}
+section{padding-top:30px;scroll-margin-top:150px}
 h2{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:700;color:var(--rose-d);line-height:1.15}
 .sub{font-size:13px;color:var(--mute);margin:4px 0 14px}
+.warn{font-size:12.5px;background:#fff4e5;color:#8a5200;border:1px solid #f6dcb3;border-radius:12px;padding:8px 12px;margin:-4px 0 14px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
 @media(max-width:520px){.grid{grid-template-columns:1fr 1fr;gap:10px}}
 .card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
 .car{position:relative;aspect-ratio:3/4;background:var(--blush)}
 .car .track{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .car .track::-webkit-scrollbar{display:none}
-.car img{flex:none;width:100%;height:100%;object-fit:cover;scroll-snap-align:start;cursor:zoom-in}
+.car figure{flex:none;width:100%;height:100%;position:relative;scroll-snap-align:start}
+.car img{width:100%;height:100%;object-fit:cover;cursor:zoom-in}
+.car .tag{position:absolute;left:6px;right:6px;bottom:20px;display:flex;justify-content:center;pointer-events:none}
+.car .tag span{background:rgba(255,255,255,.92);color:var(--rose-d);font-size:11.5px;font-weight:600;padding:3px 10px;border-radius:999px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .car .count{position:absolute;right:8px;top:8px;background:rgba(0,0,0,.55);color:#fff;font-size:11px;padding:2px 8px;border-radius:999px;pointer-events:none}
-.car .dots{position:absolute;left:0;right:0;bottom:8px;display:flex;justify-content:center;gap:5px;pointer-events:none}
-.car .dots i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.6)}
+.car .dots{position:absolute;left:0;right:0;bottom:7px;display:flex;justify-content:center;gap:4px;pointer-events:none;flex-wrap:wrap;padding:0 10px}
+.car .dots i{width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.6)}
 .car .dots i.on{background:#fff}
 .car .nav{position:absolute;top:50%;transform:translateY(-50%);width:30px;height:30px;border-radius:50%;border:0;background:rgba(255,255,255,.85);color:var(--ink);font-size:16px;cursor:pointer;display:none}
 .car .prev{left:6px}.car .next{right:6px}
@@ -54,10 +64,13 @@ h2{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:700;color:v
 .body{padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
 .name{font-weight:600;font-size:14.5px;line-height:1.3}
 .desc{font-size:12px;color:var(--mute)}
-.price{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--rose-d);font-weight:700;margin-top:auto}
+.price{font-family:'Cormorant Garamond',serif;font-size:21px;color:var(--rose-d);font-weight:700;margin-top:auto;line-height:1.2}
 .price.ask{font-family:'Poppins',sans-serif;font-size:14px;font-weight:600}
 .order{display:block;text-align:center;text-decoration:none;font-size:12.5px;font-weight:600;color:var(--wa);border:1.5px solid var(--wa);border-radius:999px;padding:7px 6px;margin-top:6px}
 .order:hover{background:var(--wa);color:#fff}
+.order.off{color:var(--mute);border-color:var(--line);pointer-events:none;font-weight:500}
+.info{margin-top:22px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-size:13px;display:grid;gap:6px}
+.info b{color:var(--rose-d)}
 .note{margin-top:30px;background:var(--blush);border-radius:14px;padding:14px 16px;font-size:13px;color:var(--rose-d)}
 .pack{display:grid;gap:10px}
 .pack div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;justify-content:space-between;gap:12px;align-items:center}
@@ -79,6 +92,7 @@ h2{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:700;color:v
 .gal figcaption{position:absolute;left:8px;bottom:8px;font-size:11px;background:rgba(255,255,255,.88);color:var(--rose-d);padding:2px 9px;border-radius:999px;text-transform:capitalize}
 footer{text-align:center;color:var(--mute);font-size:12px;padding:0 20px 40px}
 footer img{width:110px;margin:0 auto 8px;opacity:.85}
+footer .soc{margin:10px 0 0}
 .fab{position:fixed;right:14px;bottom:14px;z-index:30;box-shadow:0 6px 18px rgba(0,0,0,.2)}
 #lb{position:fixed;inset:0;z-index:50;background:rgba(20,14,17,.92);display:none;align-items:center;justify-content:center;padding:16px}
 #lb.on{display:flex}
@@ -92,6 +106,7 @@ footer img{width:110px;margin:0 auto 8px;opacity:.85}
   <div class="loc" id="lokasi"></div>
   <p id="intro"></p>
   <a class="btn" id="top-wa" target="_blank" rel="noopener" href="#">Chat WhatsApp</a>
+  <div class="soc" id="soc"></div>
 </header>
 <div class="tabs">
   <nav class="main">
@@ -118,35 +133,48 @@ function rp(x){return "Rp "+Number(x).toLocaleString("id-ID")}
 function wa(t){return "https://wa.me/"+TOKO.wa+"?text="+encodeURIComponent(t)}
 function $(id){return document.getElementById(id)}
 var EMO={artifisial:"🌹",mini:"🌷",snack:"🍫",boneka:"🧸",money:"💸",custom:"🎁",dried:"🌾",fresh:"💐"};
+var IG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>';
+var TT='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.8 5.8 0 1 0 5 5.7V9.1a7.4 7.4 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.3-1.6z"/></svg>';
 
 $("logo").src=TOKO.logo;$("lokasi").textContent="📍 "+TOKO.lokasi;
 $("intro").textContent=TOKO.intro;
-$("footer").innerHTML='<img src="'+esc(TOKO.logo)+'" alt="">'+esc(TOKO.footer);
+var soc='<a target="_blank" rel="noopener" href="https://instagram.com/'+esc(TOKO.instagram)+'">'+IG+'@'+esc(TOKO.instagram)+'</a>'+
+        '<a target="_blank" rel="noopener" href="https://www.tiktok.com/@'+esc(TOKO.tiktok)+'">'+TT+'@'+esc(TOKO.tiktok)+'</a>';
+$("soc").innerHTML=soc;
+$("footer").innerHTML='<img src="'+esc(TOKO.logo)+'" alt="">'+esc(TOKO.footer)+'<div class="soc">'+soc+'</div>';
 var hi=wa("Halo kak "+TOKO.nama+", saya mau tanya katalog");
 $("top-wa").href=hi;$("fab-wa").href=hi;
 
 /* ---------- Katalog ---------- */
+function rentang(p){
+  if(!p.hargaMin)return '<div class="price ask">Tanya harga</div>';
+  return '<div class="price">'+rp(p.hargaMin)+(p.hargaMax>p.hargaMin?' – '+Number(p.hargaMax).toLocaleString("id-ID"):'')+'</div>';
+}
+function labelFoto(f){return (f.harga?rp(f.harga):"")+(f.harga&&f.ket?" · ":"")+(f.ket||"")}
+function pesanFoto(k,p,f){return "Halo kak, saya mau pesan "+k.judul+" ("+p.nama+")"+(f&&labelFoto(f)?": "+labelFoto(f):"")}
 var kat=KATEGORI.filter(function(k){return k.tampil!==false&&k.produk.some(function(p){return p.tampil!==false})});
-var chipsKatalog="",h="";
-kat.forEach(function(k){
-  chipsKatalog+='<a href="#k-'+esc(k.id)+'">'+esc(k.judul)+'</a>';
-  h+='<section id="k-'+esc(k.id)+'"><h2>'+esc(k.judul)+'</h2><p class="sub">'+esc(k.sub)+'</p><div class="grid">';
-  k.produk.filter(function(p){return p.tampil!==false}).forEach(function(p){
-    var f=p.foto||[],pic;
+var chipsKatalog="",h='<div class="info"><div><b>📍 Lokasi:</b> '+esc(TOKO.lokasi)+'</div><div><b>🛵 Order online:</b> '+esc(TOKO.pengiriman)+'</div><div><b>💬 Cara pesan:</b> geser foto, pilih model yang kamu suka, lalu tekan “Pesan lewat WhatsApp”.</div></div>';
+kat.forEach(function(k,ki){
+  chipsKatalog+='<a class="cat" href="#k-'+esc(k.id)+'"><span class="ph">'+(k.cover?'<img src="'+esc(k.cover)+'" alt="">':EMO[k.id]||"💐")+'</span>'+esc(k.judul)+'</a>';
+  h+='<section id="k-'+esc(k.id)+'"><h2>'+esc(k.judul)+'</h2><p class="sub">'+esc(k.sub)+'</p>'+(k.pesan===false?'<div class="warn">⚠️ Kategori ini tidak bisa dipesan langsung lewat katalog.</div>':'')+'<div class="grid">';
+  k.produk.filter(function(p){return p.tampil!==false}).forEach(function(p,pi){
+    var f=p.foto||[],pic,id=ki+"-"+pi;
     if(f.length){
-      pic='<div class="car"><div class="track">'+f.map(function(s,i){return '<img loading="lazy" src="'+esc(s)+'" alt="'+esc(k.judul+" "+p.nama+" "+(i+1))+'">'}).join("")+'</div>';
+      pic='<div class="car" data-id="'+id+'"><div class="track">'+f.map(function(x,i){
+        var l=labelFoto(x);
+        return '<figure><img loading="lazy" src="'+esc(x.src)+'" alt="'+esc(k.judul+" "+p.nama+" "+l)+'">'+(l?'<div class="tag"><span>'+esc(l)+'</span></div>':'')+'</figure>'}).join("")+'</div>';
       if(f.length>1)pic+='<span class="count">1/'+f.length+'</span><div class="dots">'+f.map(function(_,i){return '<i'+(i?'':' class="on"')+'></i>'}).join("")+'</div><button class="nav prev" aria-label="Sebelumnya">‹</button><button class="nav next" aria-label="Berikutnya">›</button>';
       pic+='</div>';
     } else pic='<div class="noimg">'+(EMO[k.id]||"💐")+'</div>';
-    var harga=p.harga?'<div class="price">'+rp(p.harga)+'</div>':'<div class="price ask">Tanya harga</div>';
-    var pesan="Halo kak, saya mau pesan "+k.judul+": "+p.nama+(p.harga?" ("+rp(p.harga)+")":"");
-    h+='<div class="card">'+pic+'<div class="body"><div class="name">'+esc(p.nama)+'</div>'+(p.deskripsi?'<div class="desc">'+esc(p.deskripsi)+'</div>':'')+harga+
-       '<a class="order" target="_blank" rel="noopener" href="'+wa(pesan)+'">Pesan lewat WhatsApp</a></div></div>';
+    var lain=(p.lain||[]).map(function(t){return '<div class="desc">'+esc(t)+'</div>'}).join("");
+    var btn=k.pesan===false?'<span class="order off">Pre-order jauh hari · tanya via WA</span>'
+           :'<a class="order" id="o-'+id+'" target="_blank" rel="noopener" href="'+wa(pesanFoto(k,p,f[0]))+'">Pesan lewat WhatsApp</a>';
+    h+='<div class="card">'+pic+'<div class="body"><div class="name">'+esc(p.nama)+'</div>'+lain+rentang(p)+btn+'</div></div>';
   });
   h+='</div></section>';
 });
 if(PACKAGING.length){
-  chipsKatalog+='<a href="#k-packaging">Packaging</a>';
+  chipsKatalog+='<a class="cat" href="#k-packaging"><span class="ph">🛍️</span>Packaging</a>';
   h+='<section id="k-packaging"><h2>Packaging</h2><p class="sub">Tambahan untuk membungkus hadiahmu.</p><div class="pack">'+
     PACKAGING.map(function(p){return '<div><span>'+esc(p.nama)+'<small>'+esc(p.deskripsi)+'</small></span><b>'+rp(p.harga)+'</b></div>'}).join("")+'</div></section>';
 }
@@ -186,12 +214,14 @@ $("chips").addEventListener("click",function(e){
   document.querySelectorAll("#gal figure").forEach(function(f){f.style.display=!b.dataset.t||f.dataset.t===b.dataset.t?"":"none"});
 });
 
-/* ---------- Carousel ---------- */
+/* ---------- Carousel: tombol pesan ikut foto yang sedang tampil ---------- */
 document.querySelectorAll(".car").forEach(function(c){
   var t=c.querySelector(".track"),n=t.children.length,cnt=c.querySelector(".count"),dots=c.querySelectorAll(".dots i");
+  var ids=c.dataset.id.split("-"),k=kat[+ids[0]],p=k.produk.filter(function(x){return x.tampil!==false})[+ids[1]],o=$("o-"+c.dataset.id);
   if(n<2)return;
   function idx(){return Math.round(t.scrollLeft/t.clientWidth)}
-  t.addEventListener("scroll",function(){var i=idx();cnt.textContent=(i+1)+"/"+n;dots.forEach(function(d,j){d.classList.toggle("on",j===i)})},{passive:true});
+  t.addEventListener("scroll",function(){var i=idx();cnt.textContent=(i+1)+"/"+n;dots.forEach(function(d,j){d.classList.toggle("on",j===i)});
+    if(o)o.href=wa(pesanFoto(k,p,p.foto[i]))},{passive:true});
   c.querySelector(".prev").onclick=function(){t.scrollTo({left:(idx()-1)*t.clientWidth,behavior:"smooth"})};
   c.querySelector(".next").onclick=function(){t.scrollTo({left:((idx()+1)%n)*t.clientWidth,behavior:"smooth"})};
 });
