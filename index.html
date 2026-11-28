@@ -110,8 +110,9 @@ footer img{width:110px;margin:0 auto 8px;opacity:.85}
 <a class="btn fab" id="fab-wa" target="_blank" rel="noopener" href="#">Pesan via WhatsApp</a>
 <div id="lb"><button aria-label="Tutup">×</button><img alt=""></div>
 
-<script src="products.js"></script>
+<script>document.write('<script src="products.js?v='+Date.now()+'"><\/script>')</script>
 <script>
+if(typeof WARNA==="undefined")window.WARNA=[];if(typeof KOLEKSI==="undefined")window.KOLEKSI=[];if(typeof PACKAGING==="undefined")window.PACKAGING=[];
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function rp(x){return "Rp "+Number(x).toLocaleString("id-ID")}
 function wa(t){return "https://wa.me/"+TOKO.wa+"?text="+encodeURIComponent(t)}
