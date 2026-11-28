@@ -12,7 +12,7 @@ const TOKO = {
  "wa": "6289672676706",
  "instagram": "aniflorals",
  "tiktok": "aniflorals",
- "intro": "Buket bunga artifisial, snack, boneka, money bouquet, dan custom. Pilih buketnya, chat WhatsApp, kami siapkan.",
+ "intro": "Buket bunga artificial, snack, boneka, money bouquet, dan custom. Pilih buketnya, chat WhatsApp, kami siapkan.",
  "pengiriman": "Bisa ambil di tempat atau order online, dikirim lewat GrabExpress, GoSend, atau jasa kirim lainnya.",
  "catatan": "Harga dapat berubah sewaktu-waktu mengikuti harga bahan. Mau warna lain atau isi berbeda? Chat saja, kami bantu sesuaikan.",
  "footer": "Aniflorals · Kalianyar, Kapas, Bojonegoro, Jawa Timur",
@@ -42,7 +42,7 @@ const SIZE = [
  {
   "id": "large",
   "judul": "Large",
-  "foto": "foto/artifisial-bouquet-145k-180k-11.jpg",
+  "foto": "foto/artificial-bouquet-145k-180k-11.jpg",
   "ket": "Menutupi badan bagian atas, dipeluk dua tangan."
  },
  {
@@ -57,10 +57,10 @@ const REVIEW = [];
 
 const KATEGORI = [
  {
-  "id": "artifisial",
-  "judul": "Bouquet Artifisial",
-  "sub": "Bunga artifisial, awet dan tidak layu.",
-  "cover": "foto/artifisial-bouquet-145k-180k-7.jpg",
+  "id": "artificial",
+  "judul": "Bouquet Artificial",
+  "sub": "Bunga artificial, awet dan tidak layu.",
+  "cover": "foto/artificial-bouquet-145k-180k-5.jpg",
   "pesan": true,
   "tampil": true,
   "produk": [
@@ -70,102 +70,87 @@ const KATEGORI = [
     "hargaMax": 85000,
     "foto": [
      {
-      "src": "foto/artifisial-bouquet-65k-85k-1.jpg",
+      "src": "foto/artificial-bouquet-65k-85k-1.jpg",
       "harga": 65000,
       "ket": "5 tangkai"
      },
      {
-      "src": "foto/artifisial-bouquet-65k-85k-2.jpg",
+      "src": "foto/artificial-bouquet-65k-85k-2.jpg",
       "harga": 70000,
       "ket": "6 tangkai"
      },
      {
-      "src": "foto/artifisial-bouquet-65k-85k-3.jpg",
+      "src": "foto/artificial-bouquet-65k-85k-3.jpg",
       "harga": 70000,
       "ket": "6 tangkai"
      },
      {
-      "src": "foto/artifisial-bouquet-65k-85k-4.jpg",
+      "src": "foto/artificial-bouquet-65k-85k-4.jpg",
       "harga": 70000,
       "ket": "5 tangkai + lampu"
      },
      {
-      "src": "foto/artifisial-bouquet-65k-85k-5.jpg",
+      "src": "foto/artificial-bouquet-65k-85k-5.jpg",
       "harga": 75000,
       "ket": "7 tangkai"
      },
      {
-      "src": "foto/artifisial-bouquet-65k-85k-6.jpg",
+      "src": "foto/artificial-bouquet-65k-85k-6.jpg",
       "harga": 75000,
       "ket": "7 tangkai"
      },
      {
-      "src": "foto/artifisial-bouquet-65k-85k-7.jpg",
+      "src": "foto/artificial-bouquet-65k-85k-7.jpg",
       "harga": 75000,
       "ket": ""
      },
      {
-      "src": "foto/artifisial-bouquet-65k-85k-8.jpg",
+      "src": "foto/artificial-bouquet-65k-85k-8.jpg",
       "harga": 75000,
       "ket": ""
      },
      {
-      "src": "foto/artifisial-bouquet-65k-85k-9.jpg",
-      "harga": 75000,
-      "ket": ""
-     },
-     {
-      "src": "foto/artifisial-bouquet-65k-85k-10.jpg",
-      "harga": 75000,
-      "ket": ""
-     },
-     {
-      "src": "foto/artifisial-bouquet-65k-85k-11.jpg",
+      "src": "foto/artificial-bouquet-65k-85k-9.jpg",
       "harga": 75000,
       "ket": "rose"
      },
      {
-      "src": "foto/artifisial-bouquet-65k-85k-12.jpg",
+      "src": "foto/artificial-bouquet-65k-85k-10.jpg",
       "harga": 75000,
       "ket": "rose"
      },
      {
-      "src": "foto/artifisial-bouquet-65k-85k-13.jpg",
+      "src": "foto/artificial-bouquet-65k-85k-11.jpg",
       "harga": 80000,
       "ket": "2 sunflower"
      },
      {
-      "src": "foto/artifisial-bouquet-65k-85k-14.jpg",
+      "src": "foto/artificial-bouquet-65k-85k-12.jpg",
       "harga": 80000,
       "ket": ""
      },
      {
-      "src": "foto/artifisial-bouquet-65k-85k-15.jpg",
+      "src": "foto/artificial-bouquet-65k-85k-13.jpg",
       "harga": 80000,
       "ket": "5 tangkai + lampu"
      },
      {
-      "src": "foto/artifisial-bouquet-65k-85k-16.jpg",
+      "src": "foto/artificial-bouquet-65k-85k-14.jpg",
       "harga": 80000,
       "ket": ""
      },
      {
-      "src": "foto/artifisial-bouquet-65k-85k-17.jpg",
+      "src": "foto/artificial-bouquet-65k-85k-15.jpg",
       "harga": 80000,
       "ket": "pretty"
      },
      {
-      "src": "foto/artifisial-bouquet-65k-85k-18.jpg",
+      "src": "foto/artificial-bouquet-65k-85k-16.jpg",
       "harga": 85000,
       "ket": "butterfly"
      },
      {
-      "src": "foto/artifisial-bouquet-65k-85k-19.jpg",
-      "harga": 85000,
-      "ket": ""
-     },
-     {
-      "src": "foto/artifisial-bouquet-65k-85k-20.jpg",
+      "src": "foto/artificial-bouquet-65k-85k-17.jpg",
       "harga": 85000,
       "ket": ""
      }
@@ -179,52 +164,52 @@ const KATEGORI = [
     "hargaMax": 130000,
     "foto": [
      {
-      "src": "foto/artifisial-bouquet-95k-130k-1.jpg",
+      "src": "foto/artificial-bouquet-95k-130k-1.jpg",
       "harga": 95000,
       "ket": "royal queen"
      },
      {
-      "src": "foto/artifisial-bouquet-95k-130k-2.jpg",
+      "src": "foto/artificial-bouquet-95k-130k-2.jpg",
       "harga": 95000,
       "ket": "majesty roses"
      },
      {
-      "src": "foto/artifisial-bouquet-95k-130k-3.jpg",
+      "src": "foto/artificial-bouquet-95k-130k-3.jpg",
       "harga": 100000,
       "ket": ""
      },
      {
-      "src": "foto/artifisial-bouquet-95k-130k-4.jpg",
+      "src": "foto/artificial-bouquet-95k-130k-4.jpg",
       "harga": 115000,
       "ket": ""
      },
      {
-      "src": "foto/artifisial-bouquet-95k-130k-5.jpg",
+      "src": "foto/artificial-bouquet-95k-130k-5.jpg",
       "harga": 125000,
       "ket": "9 mawar"
      },
      {
-      "src": "foto/artifisial-bouquet-95k-130k-6.jpg",
+      "src": "foto/artificial-bouquet-95k-130k-6.jpg",
       "harga": 125000,
       "ket": ""
      },
      {
-      "src": "foto/artifisial-bouquet-95k-130k-7.jpg",
+      "src": "foto/artificial-bouquet-95k-130k-7.jpg",
       "harga": 125000,
       "ket": ""
      },
      {
-      "src": "foto/artifisial-bouquet-95k-130k-8.jpg",
+      "src": "foto/artificial-bouquet-95k-130k-8.jpg",
       "harga": 125000,
       "ket": ""
      },
      {
-      "src": "foto/artifisial-bouquet-95k-130k-9.jpg",
+      "src": "foto/artificial-bouquet-95k-130k-9.jpg",
       "harga": 130000,
       "ket": ""
      },
      {
-      "src": "foto/artifisial-bouquet-95k-130k-10.jpg",
+      "src": "foto/artificial-bouquet-95k-130k-10.jpg",
       "harga": 130000,
       "ket": ""
      }
@@ -238,77 +223,77 @@ const KATEGORI = [
     "hargaMax": 180000,
     "foto": [
      {
-      "src": "foto/artifisial-bouquet-145k-180k-1.jpg",
+      "src": "foto/artificial-bouquet-145k-180k-1.jpg",
       "harga": 145000,
       "ket": "9 mawar + caspea"
      },
      {
-      "src": "foto/artifisial-bouquet-145k-180k-2.jpg",
+      "src": "foto/artificial-bouquet-145k-180k-2.jpg",
       "harga": 145000,
       "ket": "9 mawar + caspea"
      },
      {
-      "src": "foto/artifisial-bouquet-145k-180k-3.jpg",
+      "src": "foto/artificial-bouquet-145k-180k-3.jpg",
       "harga": 145000,
       "ket": "mawar beludru + caspea"
      },
      {
-      "src": "foto/artifisial-bouquet-145k-180k-4.jpg",
+      "src": "foto/artificial-bouquet-145k-180k-4.jpg",
       "harga": 145000,
       "ket": "9 mawar + caspea"
      },
      {
-      "src": "foto/artifisial-bouquet-145k-180k-5.jpg",
+      "src": "foto/artificial-bouquet-145k-180k-5.jpg",
       "harga": 145000,
       "ket": ""
      },
      {
-      "src": "foto/artifisial-bouquet-145k-180k-6.jpg",
+      "src": "foto/artificial-bouquet-145k-180k-6.jpg",
       "harga": 150000,
       "ket": "big mix flowers"
      },
      {
-      "src": "foto/artifisial-bouquet-145k-180k-7.jpg",
+      "src": "foto/artificial-bouquet-145k-180k-7.jpg",
       "harga": 175000,
       "ket": ""
      },
      {
-      "src": "foto/artifisial-bouquet-145k-180k-8.jpg",
+      "src": "foto/artificial-bouquet-145k-180k-8.jpg",
       "harga": 175000,
       "ket": "15 tangkai mawar"
      },
      {
-      "src": "foto/artifisial-bouquet-145k-180k-9.jpg",
+      "src": "foto/artificial-bouquet-145k-180k-9.jpg",
       "harga": 175000,
       "ket": "15 tangkai mawar"
      },
      {
-      "src": "foto/artifisial-bouquet-145k-180k-10.jpg",
+      "src": "foto/artificial-bouquet-145k-180k-10.jpg",
       "harga": 175000,
       "ket": "15 tangkai mawar"
      },
      {
-      "src": "foto/artifisial-bouquet-145k-180k-11.jpg",
+      "src": "foto/artificial-bouquet-145k-180k-11.jpg",
       "harga": 175000,
       "ket": "15 tangkai mawar"
      },
      {
-      "src": "foto/artifisial-bouquet-145k-180k-12.jpg",
+      "src": "foto/artificial-bouquet-145k-180k-12.jpg",
       "harga": 175000,
       "ket": ""
      },
      {
-      "src": "foto/artifisial-bouquet-145k-180k-13.jpg",
+      "src": "foto/artificial-bouquet-145k-180k-13.jpg",
       "harga": 175000,
       "ket": ""
      },
      {
-      "src": "foto/artifisial-bouquet-145k-180k-14.jpg",
+      "src": "foto/artificial-bouquet-145k-180k-14.jpg",
       "harga": 175000,
       "ket": "fia tulip & roses"
      },
      {
-      "src": "foto/artifisial-bouquet-145k-180k-15.jpg",
+      "src": "foto/artificial-bouquet-145k-180k-15.jpg",
       "harga": 180000,
       "ket": "15 tangkai mawar"
      }
@@ -322,7 +307,7 @@ const KATEGORI = [
     "hargaMax": 230000,
     "foto": [
      {
-      "src": "foto/artifisial-bouquet-230k-1.jpg",
+      "src": "foto/artificial-bouquet-230k-1.jpg",
       "harga": 230000,
       "ket": "15 mawar + Beng-Beng"
      }
@@ -336,42 +321,42 @@ const KATEGORI = [
     "hargaMax": 0,
     "foto": [
      {
-      "src": "foto/artifisial-round-bouquet-butterfly-1.jpg",
+      "src": "foto/artificial-round-bouquet-butterfly-1.jpg",
       "harga": 0,
       "ket": ""
      },
      {
-      "src": "foto/artifisial-round-bouquet-butterfly-2.jpg",
+      "src": "foto/artificial-round-bouquet-butterfly-2.jpg",
       "harga": 0,
       "ket": ""
      },
      {
-      "src": "foto/artifisial-round-bouquet-butterfly-3.jpg",
+      "src": "foto/artificial-round-bouquet-butterfly-3.jpg",
       "harga": 0,
       "ket": ""
      },
      {
-      "src": "foto/artifisial-round-bouquet-butterfly-4.jpg",
+      "src": "foto/artificial-round-bouquet-butterfly-4.jpg",
       "harga": 0,
       "ket": ""
      },
      {
-      "src": "foto/artifisial-round-bouquet-butterfly-5.jpg",
+      "src": "foto/artificial-round-bouquet-butterfly-5.jpg",
       "harga": 0,
       "ket": ""
      },
      {
-      "src": "foto/artifisial-round-bouquet-butterfly-6.jpg",
+      "src": "foto/artificial-round-bouquet-butterfly-6.jpg",
       "harga": 0,
       "ket": ""
      },
      {
-      "src": "foto/artifisial-round-bouquet-butterfly-7.jpg",
+      "src": "foto/artificial-round-bouquet-butterfly-7.jpg",
       "harga": 0,
       "ket": ""
      },
      {
-      "src": "foto/artifisial-round-bouquet-butterfly-8.jpg",
+      "src": "foto/artificial-round-bouquet-butterfly-8.jpg",
       "harga": 0,
       "ket": ""
      }
@@ -480,84 +465,69 @@ const KATEGORI = [
   "tampil": true,
   "produk": [
    {
-    "nama": "Snack 30k – 40k",
+    "nama": "Snack 30k – 37k",
     "hargaMin": 30000,
-    "hargaMax": 40000,
+    "hargaMax": 37000,
     "foto": [
      {
-      "src": "foto/snack-snack-30k-40k-1.jpg",
+      "src": "foto/snack-snack-30k-37k-1.jpg",
       "harga": 30000,
       "ket": ""
      },
      {
-      "src": "foto/snack-snack-30k-40k-2.jpg",
+      "src": "foto/snack-snack-30k-37k-2.jpg",
       "harga": 30000,
       "ket": ""
      },
      {
-      "src": "foto/snack-snack-30k-40k-3.jpg",
+      "src": "foto/snack-snack-30k-37k-3.jpg",
       "harga": 30000,
       "ket": ""
      },
      {
-      "src": "foto/snack-snack-30k-40k-4.jpg",
+      "src": "foto/snack-snack-30k-37k-4.jpg",
       "harga": 30000,
       "ket": ""
      },
      {
-      "src": "foto/snack-snack-30k-40k-5.jpg",
+      "src": "foto/snack-snack-30k-37k-5.jpg",
       "harga": 35000,
       "ket": ""
      },
      {
-      "src": "foto/snack-snack-30k-40k-6.jpg",
+      "src": "foto/snack-snack-30k-37k-6.jpg",
       "harga": 35000,
       "ket": "kolokium"
      },
      {
-      "src": "foto/snack-snack-30k-40k-7.jpg",
+      "src": "foto/snack-snack-30k-37k-7.jpg",
       "harga": 35000,
       "ket": "kolokium"
      },
      {
-      "src": "foto/snack-snack-30k-40k-8.jpg",
+      "src": "foto/snack-snack-30k-37k-8.jpg",
       "harga": 35000,
       "ket": "kolokium"
      },
      {
-      "src": "foto/snack-snack-30k-40k-9.jpg",
+      "src": "foto/snack-snack-30k-37k-9.jpg",
       "harga": 35000,
       "ket": "kolokium"
      },
      {
-      "src": "foto/snack-snack-30k-40k-10.jpg",
+      "src": "foto/snack-snack-30k-37k-10.jpg",
       "harga": 35000,
       "ket": "kolokium"
      },
      {
-      "src": "foto/snack-snack-30k-40k-11.jpg",
+      "src": "foto/snack-snack-30k-37k-11.jpg",
       "harga": 35000,
       "ket": "kolokium"
      },
      {
-      "src": "foto/snack-snack-30k-40k-12.jpg",
+      "src": "foto/snack-snack-30k-37k-12.jpg",
       "harga": 37000,
       "ket": "kolokium"
-     },
-     {
-      "src": "foto/snack-snack-30k-40k-13.jpg",
-      "harga": 37000,
-      "ket": "kolokium"
-     },
-     {
-      "src": "foto/snack-snack-30k-40k-14.jpg",
-      "harga": 40000,
-      "ket": ""
-     },
-     {
-      "src": "foto/snack-snack-30k-40k-15.jpg",
-      "harga": 40000,
-      "ket": ""
      }
     ],
     "lain": [],
@@ -654,23 +624,23 @@ const KATEGORI = [
      },
      {
       "src": "foto/snack-snack-75k-85k-4.jpg",
-      "harga": 75000,
-      "ket": ""
+      "harga": 80000,
+      "ket": "large"
      },
      {
       "src": "foto/snack-snack-75k-85k-5.jpg",
       "harga": 80000,
-      "ket": "large"
+      "ket": ""
      },
      {
       "src": "foto/snack-snack-75k-85k-6.jpg",
       "harga": 80000,
-      "ket": ""
+      "ket": "large"
      },
      {
       "src": "foto/snack-snack-75k-85k-7.jpg",
-      "harga": 80000,
-      "ket": "large"
+      "harga": 85000,
+      "ket": ""
      },
      {
       "src": "foto/snack-snack-75k-85k-8.jpg",
@@ -684,16 +654,6 @@ const KATEGORI = [
      },
      {
       "src": "foto/snack-snack-75k-85k-10.jpg",
-      "harga": 85000,
-      "ket": ""
-     },
-     {
-      "src": "foto/snack-snack-75k-85k-11.jpg",
-      "harga": 85000,
-      "ket": ""
-     },
-     {
-      "src": "foto/snack-snack-75k-85k-12.jpg",
       "harga": 85000,
       "ket": ""
      }
@@ -737,8 +697,8 @@ const KATEGORI = [
  {
   "id": "snackflower",
   "judul": "Snack x Flower",
-  "sub": "Perpaduan snack dan bunga artifisial dalam satu buket.",
-  "cover": "foto/snackflower-snack-x-flower-95k-125k-8.jpg",
+  "sub": "Perpaduan snack dan bunga artificial dalam satu buket.",
+  "cover": "foto/snackflower-snack-x-flower-100k-125k-7.jpg",
   "pesan": true,
   "tampil": true,
   "produk": [
@@ -767,62 +727,57 @@ const KATEGORI = [
     "tampil": true
    },
    {
-    "nama": "Snack x flower 95k – 125k",
-    "hargaMin": 95000,
+    "nama": "Snack x flower 100k – 125k",
+    "hargaMin": 100000,
     "hargaMax": 125000,
     "foto": [
      {
-      "src": "foto/snackflower-snack-x-flower-95k-125k-1.jpg",
-      "harga": 95000,
-      "ket": "snack + mawar"
-     },
-     {
-      "src": "foto/snackflower-snack-x-flower-95k-125k-2.jpg",
+      "src": "foto/snackflower-snack-x-flower-100k-125k-1.jpg",
       "harga": 100000,
       "ket": "snack + dried flowers"
      },
      {
-      "src": "foto/snackflower-snack-x-flower-95k-125k-3.jpg",
+      "src": "foto/snackflower-snack-x-flower-100k-125k-2.jpg",
       "harga": 115000,
       "ket": "mix M"
      },
      {
-      "src": "foto/snackflower-snack-x-flower-95k-125k-4.jpg",
+      "src": "foto/snackflower-snack-x-flower-100k-125k-3.jpg",
       "harga": 115000,
       "ket": "mix M"
      },
      {
-      "src": "foto/snackflower-snack-x-flower-95k-125k-5.jpg",
+      "src": "foto/snackflower-snack-x-flower-100k-125k-4.jpg",
       "harga": 115000,
       "ket": "mix M"
      },
      {
-      "src": "foto/snackflower-snack-x-flower-95k-125k-6.jpg",
+      "src": "foto/snackflower-snack-x-flower-100k-125k-5.jpg",
       "harga": 120000,
       "ket": ""
      },
      {
-      "src": "foto/snackflower-snack-x-flower-95k-125k-7.jpg",
+      "src": "foto/snackflower-snack-x-flower-100k-125k-6.jpg",
       "harga": 120000,
       "ket": ""
      },
      {
-      "src": "foto/snackflower-snack-x-flower-95k-125k-8.jpg",
+      "src": "foto/snackflower-snack-x-flower-100k-125k-7.jpg",
       "harga": 125000,
       "ket": ""
      },
      {
-      "src": "foto/snackflower-snack-x-flower-95k-125k-9.jpg",
+      "src": "foto/snackflower-snack-x-flower-100k-125k-8.jpg",
       "harga": 125000,
       "ket": ""
      },
      {
-      "src": "foto/snackflower-snack-x-flower-95k-125k-10.jpg",
+      "src": "foto/snackflower-snack-x-flower-100k-125k-9.jpg",
       "harga": 125000,
       "ket": ""
      },
      {
-      "src": "foto/snackflower-snack-x-flower-95k-125k-11.jpg",
+      "src": "foto/snackflower-snack-x-flower-100k-125k-10.jpg",
       "harga": 125000,
       "ket": ""
      }
@@ -1139,14 +1094,14 @@ const KATEGORI = [
   "id": "fresh",
   "judul": "Fresh Flower",
   "sub": "Fresh flower hanya bisa dipesan jauh-jauh hari (maksimal H-2) dan untuk skala besar saja. Tidak bisa dipesan dadakan.",
-  "cover": "foto/fresh-contoh-fresh-flower-4.jpg",
+  "cover": "foto/fresh-contoh-fresh-flower-3.jpg",
   "pesan": false,
   "tampil": true,
   "produk": [
    {
     "nama": "Contoh fresh flower",
     "hargaMin": 135000,
-    "hargaMax": 165000,
+    "hargaMax": 135000,
     "foto": [
      {
       "src": "foto/fresh-contoh-fresh-flower-1.jpg",
@@ -1160,8 +1115,8 @@ const KATEGORI = [
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-3.jpg",
-      "harga": 165000,
-      "ket": "mawar merah"
+      "harga": 0,
+      "ket": ""
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-4.jpg",
@@ -1222,11 +1177,6 @@ const KATEGORI = [
       "src": "foto/fresh-contoh-fresh-flower-15.jpg",
       "harga": 0,
       "ket": ""
-     },
-     {
-      "src": "foto/fresh-contoh-fresh-flower-16.jpg",
-      "harga": 0,
-      "ket": ""
      }
     ],
     "lain": [
@@ -1252,81 +1202,75 @@ const WARNA = [
   "judul": "Tema Pink",
   "kode": "#f4b6c8",
   "foto": [
-   "foto/artifisial-bouquet-65k-85k-5.jpg",
-   "foto/artifisial-bouquet-65k-85k-10.jpg",
-   "foto/artifisial-bouquet-65k-85k-11.jpg",
-   "foto/artifisial-bouquet-65k-85k-17.jpg",
-   "foto/artifisial-bouquet-65k-85k-18.jpg",
-   "foto/artifisial-bouquet-65k-85k-19.jpg",
-   "foto/artifisial-bouquet-65k-85k-20.jpg",
-   "foto/artifisial-bouquet-95k-130k-2.jpg",
-   "foto/artifisial-bouquet-95k-130k-3.jpg",
-   "foto/artifisial-bouquet-95k-130k-5.jpg",
-   "foto/artifisial-bouquet-95k-130k-6.jpg",
-   "foto/artifisial-bouquet-95k-130k-7.jpg",
-   "foto/artifisial-bouquet-145k-180k-1.jpg",
-   "foto/artifisial-bouquet-145k-180k-3.jpg",
-   "foto/artifisial-bouquet-145k-180k-4.jpg",
-   "foto/artifisial-bouquet-145k-180k-6.jpg",
-   "foto/artifisial-bouquet-145k-180k-8.jpg",
-   "foto/artifisial-bouquet-145k-180k-11.jpg",
-   "foto/artifisial-bouquet-145k-180k-12.jpg",
-   "foto/artifisial-bouquet-145k-180k-13.jpg",
-   "foto/artifisial-bouquet-145k-180k-15.jpg",
-   "foto/artifisial-bouquet-230k-1.jpg",
-   "foto/artifisial-round-bouquet-butterfly-1.jpg",
-   "foto/artifisial-round-bouquet-butterfly-2.jpg",
-   "foto/artifisial-round-bouquet-butterfly-3.jpg",
-   "foto/artifisial-round-bouquet-butterfly-6.jpg",
-   "foto/artifisial-round-bouquet-butterfly-8.jpg",
+   "foto/artificial-bouquet-65k-85k-5.jpg",
+   "foto/artificial-bouquet-65k-85k-8.jpg",
+   "foto/artificial-bouquet-65k-85k-9.jpg",
+   "foto/artificial-bouquet-65k-85k-15.jpg",
+   "foto/artificial-bouquet-65k-85k-16.jpg",
+   "foto/artificial-bouquet-65k-85k-17.jpg",
+   "foto/artificial-bouquet-95k-130k-2.jpg",
+   "foto/artificial-bouquet-95k-130k-3.jpg",
+   "foto/artificial-bouquet-95k-130k-5.jpg",
+   "foto/artificial-bouquet-95k-130k-6.jpg",
+   "foto/artificial-bouquet-95k-130k-7.jpg",
+   "foto/artificial-bouquet-145k-180k-1.jpg",
+   "foto/artificial-bouquet-145k-180k-3.jpg",
+   "foto/artificial-bouquet-145k-180k-4.jpg",
+   "foto/artificial-bouquet-145k-180k-6.jpg",
+   "foto/artificial-bouquet-145k-180k-8.jpg",
+   "foto/artificial-bouquet-145k-180k-11.jpg",
+   "foto/artificial-bouquet-145k-180k-12.jpg",
+   "foto/artificial-bouquet-145k-180k-13.jpg",
+   "foto/artificial-bouquet-145k-180k-15.jpg",
+   "foto/artificial-bouquet-230k-1.jpg",
+   "foto/artificial-round-bouquet-butterfly-1.jpg",
+   "foto/artificial-round-bouquet-butterfly-2.jpg",
+   "foto/artificial-round-bouquet-butterfly-3.jpg",
+   "foto/artificial-round-bouquet-butterfly-6.jpg",
+   "foto/artificial-round-bouquet-butterfly-8.jpg",
    "foto/mini-mini-single-20k-45k-1.jpg",
    "foto/mini-single-mini-lainnya-3.jpg",
-   "foto/snack-snack-30k-40k-2.jpg",
-   "foto/snack-snack-30k-40k-7.jpg",
-   "foto/snack-snack-30k-40k-12.jpg",
+   "foto/snack-snack-30k-37k-2.jpg",
+   "foto/snack-snack-30k-37k-7.jpg",
    "foto/snack-snack-50k-60k-1.jpg",
    "foto/snack-snack-50k-60k-9.jpg",
    "foto/snack-snack-50k-60k-11.jpg",
    "foto/snack-snack-75k-85k-1.jpg",
-   "foto/snack-snack-75k-85k-2.jpg",
+   "foto/snack-snack-75k-85k-6.jpg",
    "foto/snack-snack-75k-85k-7.jpg",
+   "foto/snack-snack-75k-85k-8.jpg",
    "foto/snack-snack-75k-85k-9.jpg",
-   "foto/snack-snack-75k-85k-10.jpg",
-   "foto/snack-snack-75k-85k-11.jpg",
    "foto/snack-snack-115k-145k-3.jpg",
    "foto/snackflower-snack-x-flower-55k-65k-2.jpg",
    "foto/snackflower-snack-x-flower-55k-65k-3.jpg",
-   "foto/snackflower-snack-x-flower-95k-125k-3.jpg",
-   "foto/snackflower-snack-x-flower-95k-125k-4.jpg",
-   "foto/snackflower-snack-x-flower-95k-125k-5.jpg",
-   "foto/snackflower-snack-x-flower-95k-125k-8.jpg",
+   "foto/snackflower-snack-x-flower-100k-125k-2.jpg",
+   "foto/snackflower-snack-x-flower-100k-125k-3.jpg",
+   "foto/snackflower-snack-x-flower-100k-125k-4.jpg",
+   "foto/snackflower-snack-x-flower-100k-125k-7.jpg",
    "foto/boneka-boneka-115k-155k-1.jpg",
    "foto/boneka-boneka-custom-1.jpg",
    "foto/boneka-boneka-custom-2.jpg",
    "foto/money-money-bouquet-1.jpg",
    "foto/money-money-bouquet-9.jpg",
    "foto/dried-dried-flowers-90k-115k-4.jpg",
-   "foto/fresh-contoh-fresh-flower-4.jpg",
+   "foto/fresh-contoh-fresh-flower-3.jpg",
+   "foto/fresh-contoh-fresh-flower-7.jpg",
    "foto/fresh-contoh-fresh-flower-8.jpg",
-   "foto/fresh-contoh-fresh-flower-9.jpg",
-   "foto/fresh-contoh-fresh-flower-13.jpg",
-   "foto/fresh-contoh-fresh-flower-15.jpg",
+   "foto/fresh-contoh-fresh-flower-12.jpg",
+   "foto/fresh-contoh-fresh-flower-14.jpg",
    "foto/koleksi-bunga-01.jpg",
    "foto/koleksi-bunga-02.jpg",
    "foto/koleksi-bunga-03.jpg",
    "foto/koleksi-bunga-05.jpg",
    "foto/koleksi-snack-01.jpg",
-   "foto/koleksi-bunga-09.jpg",
-   "foto/koleksi-bunga-12.jpg",
-   "foto/koleksi-bunga-20.jpg",
-   "foto/koleksi-bunga-21.jpg",
-   "foto/koleksi-bunga-22.jpg",
+   "foto/koleksi-bunga-08.jpg",
+   "foto/koleksi-bunga-17.jpg",
+   "foto/koleksi-bunga-18.jpg",
+   "foto/koleksi-bunga-19.jpg",
    "foto/koleksi-snack-04.jpg",
    "foto/koleksi-snack-07.jpg",
    "foto/koleksi-snack-08.jpg",
-   "foto/koleksi-snack-13.jpg",
-   "foto/koleksi-snack-16.jpg",
-   "foto/koleksi-snack-17.jpg"
+   "foto/koleksi-snack-13.jpg"
   ]
  },
  {
@@ -1334,20 +1278,18 @@ const WARNA = [
   "judul": "Tema Merah",
   "kode": "#c9344a",
   "foto": [
-   "foto/artifisial-bouquet-145k-180k-2.jpg",
+   "foto/artificial-bouquet-145k-180k-2.jpg",
    "foto/mini-mini-single-20k-45k-4.jpg",
-   "foto/snack-snack-30k-40k-8.jpg",
+   "foto/snack-snack-30k-37k-8.jpg",
    "foto/snack-snack-50k-60k-6.jpg",
    "foto/snack-snack-50k-60k-10.jpg",
-   "foto/snack-snack-75k-85k-3.jpg",
-   "foto/snack-snack-75k-85k-6.jpg",
+   "foto/snack-snack-75k-85k-2.jpg",
+   "foto/snack-snack-75k-85k-5.jpg",
    "foto/snack-snack-115k-145k-1.jpg",
    "foto/snack-snack-115k-145k-2.jpg",
    "foto/dried-dried-flowers-90k-115k-5.jpg",
-   "foto/koleksi-bunga-11.jpg",
-   "foto/koleksi-snack-11.jpg",
-   "foto/koleksi-snack-14.jpg",
-   "foto/koleksi-snack-15.jpg"
+   "foto/koleksi-bunga-10.jpg",
+   "foto/koleksi-snack-11.jpg"
   ]
  },
  {
@@ -1355,23 +1297,22 @@ const WARNA = [
   "judul": "Tema Peach",
   "kode": "#f6c3a1",
   "foto": [
-   "foto/artifisial-bouquet-65k-85k-3.jpg",
-   "foto/artifisial-bouquet-65k-85k-14.jpg",
-   "foto/artifisial-bouquet-65k-85k-15.jpg",
-   "foto/artifisial-bouquet-145k-180k-9.jpg",
+   "foto/artificial-bouquet-65k-85k-3.jpg",
+   "foto/artificial-bouquet-65k-85k-12.jpg",
+   "foto/artificial-bouquet-65k-85k-13.jpg",
+   "foto/artificial-bouquet-145k-180k-9.jpg",
    "foto/mini-mini-single-20k-45k-3.jpg",
-   "foto/snack-snack-30k-40k-3.jpg",
-   "foto/snack-snack-30k-40k-6.jpg",
+   "foto/snack-snack-30k-37k-3.jpg",
+   "foto/snack-snack-30k-37k-6.jpg",
    "foto/snack-snack-50k-60k-4.jpg",
    "foto/snack-snack-115k-145k-4.jpg",
-   "foto/snackflower-snack-x-flower-95k-125k-1.jpg",
    "foto/boneka-boneka-115k-155k-4.jpg",
    "foto/money-money-bouquet-10.jpg",
-   "foto/fresh-contoh-fresh-flower-7.jpg",
-   "foto/koleksi-bunga-08.jpg",
-   "foto/koleksi-bunga-18.jpg",
-   "foto/koleksi-bunga-19.jpg",
-   "foto/koleksi-bunga-25.jpg"
+   "foto/fresh-contoh-fresh-flower-6.jpg",
+   "foto/koleksi-bunga-06.jpg",
+   "foto/koleksi-bunga-07.jpg",
+   "foto/koleksi-bunga-16.jpg",
+   "foto/koleksi-bunga-22.jpg"
   ]
  },
  {
@@ -1379,10 +1320,10 @@ const WARNA = [
   "judul": "Tema Kuning",
   "kode": "#f3d36b",
   "foto": [
-   "foto/artifisial-bouquet-145k-180k-7.jpg",
-   "foto/artifisial-round-bouquet-butterfly-7.jpg",
+   "foto/artificial-bouquet-145k-180k-7.jpg",
+   "foto/artificial-round-bouquet-butterfly-7.jpg",
    "foto/money-money-bouquet-5.jpg",
-   "foto/fresh-contoh-fresh-flower-14.jpg"
+   "foto/fresh-contoh-fresh-flower-13.jpg"
   ]
  },
  {
@@ -1390,16 +1331,14 @@ const WARNA = [
   "judul": "Tema Hijau / Sage",
   "kode": "#9cc5a8",
   "foto": [
-   "foto/artifisial-bouquet-65k-85k-16.jpg",
-   "foto/snack-snack-30k-40k-1.jpg",
-   "foto/snack-snack-30k-40k-5.jpg",
-   "foto/snack-snack-30k-40k-10.jpg",
+   "foto/artificial-bouquet-65k-85k-14.jpg",
+   "foto/snack-snack-30k-37k-1.jpg",
+   "foto/snack-snack-30k-37k-5.jpg",
+   "foto/snack-snack-30k-37k-10.jpg",
    "foto/boneka-boneka-80k-100k-5.jpg",
    "foto/money-money-bouquet-3.jpg",
    "foto/money-money-bouquet-4.jpg",
-   "foto/custom-custom-bouquet-3.jpg",
-   "foto/koleksi-bunga-06.jpg",
-   "foto/koleksi-bunga-07.jpg"
+   "foto/custom-custom-bouquet-3.jpg"
   ]
  },
  {
@@ -1407,33 +1346,32 @@ const WARNA = [
   "judul": "Tema Biru",
   "kode": "#9cc3e6",
   "foto": [
-   "foto/artifisial-bouquet-65k-85k-1.jpg",
-   "foto/artifisial-bouquet-65k-85k-2.jpg",
-   "foto/artifisial-bouquet-95k-130k-4.jpg",
-   "foto/artifisial-bouquet-145k-180k-5.jpg",
-   "foto/artifisial-bouquet-145k-180k-10.jpg",
-   "foto/artifisial-round-bouquet-butterfly-4.jpg",
+   "foto/artificial-bouquet-65k-85k-1.jpg",
+   "foto/artificial-bouquet-65k-85k-2.jpg",
+   "foto/artificial-bouquet-95k-130k-4.jpg",
+   "foto/artificial-bouquet-145k-180k-5.jpg",
+   "foto/artificial-bouquet-145k-180k-10.jpg",
+   "foto/artificial-round-bouquet-butterfly-4.jpg",
    "foto/mini-mini-single-20k-45k-5.jpg",
    "foto/mini-mini-single-20k-45k-6.jpg",
    "foto/mini-mini-single-20k-45k-7.jpg",
    "foto/mini-single-mini-lainnya-4.jpg",
    "foto/mini-single-mini-lainnya-5.jpg",
-   "foto/snack-snack-30k-40k-11.jpg",
+   "foto/snack-snack-30k-37k-11.jpg",
+   "foto/snack-snack-75k-85k-3.jpg",
    "foto/snack-snack-75k-85k-4.jpg",
-   "foto/snack-snack-75k-85k-5.jpg",
-   "foto/snack-snack-75k-85k-8.jpg",
-   "foto/snack-snack-75k-85k-12.jpg",
-   "foto/snackflower-snack-x-flower-95k-125k-2.jpg",
-   "foto/snackflower-snack-x-flower-95k-125k-10.jpg",
-   "foto/snackflower-snack-x-flower-95k-125k-11.jpg",
+   "foto/snack-snack-75k-85k-10.jpg",
+   "foto/snackflower-snack-x-flower-100k-125k-1.jpg",
+   "foto/snackflower-snack-x-flower-100k-125k-9.jpg",
+   "foto/snackflower-snack-x-flower-100k-125k-10.jpg",
    "foto/snackflower-snack-x-flower-135k-155k-3.jpg",
    "foto/boneka-boneka-115k-155k-3.jpg",
    "foto/money-money-bouquet-2.jpg",
    "foto/money-money-bouquet-7.jpg",
    "foto/money-money-bouquet-8.jpg",
-   "foto/fresh-contoh-fresh-flower-5.jpg",
+   "foto/fresh-contoh-fresh-flower-4.jpg",
    "foto/koleksi-snack-02.jpg",
-   "foto/koleksi-bunga-13.jpg",
+   "foto/koleksi-bunga-11.jpg",
    "foto/koleksi-snack-06.jpg",
    "foto/koleksi-snack-09.jpg"
   ]
@@ -1443,17 +1381,16 @@ const WARNA = [
   "judul": "Tema Ungu",
   "kode": "#b9a1dc",
   "foto": [
-   "foto/artifisial-round-bouquet-butterfly-5.jpg",
+   "foto/artificial-round-bouquet-butterfly-5.jpg",
    "foto/mini-single-mini-lainnya-1.jpg",
-   "foto/snack-snack-30k-40k-9.jpg",
-   "foto/snack-snack-30k-40k-13.jpg",
-   "foto/snack-snack-30k-40k-14.jpg",
+   "foto/snack-snack-30k-37k-9.jpg",
+   "foto/snack-snack-30k-37k-12.jpg",
    "foto/snack-snack-50k-60k-7.jpg",
    "foto/snackflower-snack-x-flower-55k-65k-1.jpg",
-   "foto/snackflower-snack-x-flower-95k-125k-9.jpg",
+   "foto/snackflower-snack-x-flower-100k-125k-8.jpg",
    "foto/custom-custom-bouquet-2.jpg",
    "foto/fresh-contoh-fresh-flower-1.jpg",
-   "foto/fresh-contoh-fresh-flower-10.jpg",
+   "foto/fresh-contoh-fresh-flower-9.jpg",
    "foto/koleksi-snack-03.jpg",
    "foto/koleksi-snack-05.jpg",
    "foto/koleksi-snack-10.jpg"
@@ -1464,15 +1401,15 @@ const WARNA = [
   "judul": "Tema Putih / Cream",
   "kode": "#f3ede2",
   "foto": [
-   "foto/artifisial-bouquet-65k-85k-6.jpg",
-   "foto/artifisial-bouquet-65k-85k-12.jpg",
-   "foto/artifisial-bouquet-95k-130k-1.jpg",
-   "foto/artifisial-bouquet-95k-130k-9.jpg",
+   "foto/artificial-bouquet-65k-85k-6.jpg",
+   "foto/artificial-bouquet-65k-85k-10.jpg",
+   "foto/artificial-bouquet-95k-130k-1.jpg",
+   "foto/artificial-bouquet-95k-130k-9.jpg",
    "foto/mini-mini-single-20k-45k-2.jpg",
    "foto/mini-single-mini-lainnya-2.jpg",
-   "foto/snack-snack-30k-40k-4.jpg",
-   "foto/snackflower-snack-x-flower-95k-125k-6.jpg",
-   "foto/snackflower-snack-x-flower-95k-125k-7.jpg",
+   "foto/snack-snack-30k-37k-4.jpg",
+   "foto/snackflower-snack-x-flower-100k-125k-5.jpg",
+   "foto/snackflower-snack-x-flower-100k-125k-6.jpg",
    "foto/snackflower-snack-x-flower-135k-155k-1.jpg",
    "foto/boneka-boneka-80k-100k-3.jpg",
    "foto/boneka-boneka-80k-100k-6.jpg",
@@ -1482,15 +1419,15 @@ const WARNA = [
    "foto/dried-dried-flowers-90k-115k-3.jpg",
    "foto/dried-dried-flowers-90k-115k-6.jpg",
    "foto/fresh-contoh-fresh-flower-2.jpg",
-   "foto/fresh-contoh-fresh-flower-6.jpg",
+   "foto/fresh-contoh-fresh-flower-5.jpg",
+   "foto/fresh-contoh-fresh-flower-10.jpg",
    "foto/fresh-contoh-fresh-flower-11.jpg",
-   "foto/fresh-contoh-fresh-flower-12.jpg",
    "foto/koleksi-bunga-04.jpg",
-   "foto/koleksi-bunga-10.jpg",
-   "foto/koleksi-bunga-14.jpg",
+   "foto/koleksi-bunga-09.jpg",
+   "foto/koleksi-bunga-12.jpg",
+   "foto/koleksi-bunga-13.jpg",
    "foto/koleksi-bunga-15.jpg",
-   "foto/koleksi-bunga-17.jpg",
-   "foto/koleksi-bunga-23.jpg",
+   "foto/koleksi-bunga-20.jpg",
    "foto/koleksi-boneka-01.jpg",
    "foto/koleksi-boneka-02.jpg"
   ]
@@ -1500,7 +1437,7 @@ const WARNA = [
   "judul": "Tema Coklat / Nude",
   "kode": "#b08868",
   "foto": [
-   "foto/artifisial-bouquet-145k-180k-14.jpg",
+   "foto/artificial-bouquet-145k-180k-14.jpg",
    "foto/snack-snack-50k-60k-5.jpg",
    "foto/snack-snack-50k-60k-8.jpg",
    "foto/snack-snack-50k-60k-12.jpg",
@@ -1509,9 +1446,8 @@ const WARNA = [
    "foto/boneka-boneka-115k-155k-2.jpg",
    "foto/boneka-boneka-custom-3.jpg",
    "foto/money-money-bouquet-6.jpg",
-   "foto/fresh-contoh-fresh-flower-16.jpg",
-   "foto/koleksi-snack-18.jpg",
-   "foto/koleksi-boneka-03.jpg"
+   "foto/fresh-contoh-fresh-flower-15.jpg",
+   "foto/koleksi-snack-14.jpg"
   ]
  },
  {
@@ -1519,14 +1455,11 @@ const WARNA = [
   "judul": "Tema Hitam / Abu",
   "kode": "#55575c",
   "foto": [
-   "foto/artifisial-bouquet-65k-85k-4.jpg",
-   "foto/artifisial-bouquet-65k-85k-7.jpg",
-   "foto/artifisial-bouquet-65k-85k-8.jpg",
-   "foto/artifisial-bouquet-65k-85k-9.jpg",
-   "foto/artifisial-bouquet-65k-85k-13.jpg",
-   "foto/artifisial-bouquet-95k-130k-8.jpg",
-   "foto/artifisial-bouquet-95k-130k-10.jpg",
-   "foto/snack-snack-30k-40k-15.jpg",
+   "foto/artificial-bouquet-65k-85k-4.jpg",
+   "foto/artificial-bouquet-65k-85k-7.jpg",
+   "foto/artificial-bouquet-65k-85k-11.jpg",
+   "foto/artificial-bouquet-95k-130k-8.jpg",
+   "foto/artificial-bouquet-95k-130k-10.jpg",
    "foto/snack-snack-50k-60k-2.jpg",
    "foto/snack-snack-50k-60k-3.jpg",
    "foto/boneka-boneka-80k-100k-1.jpg",
@@ -1535,12 +1468,10 @@ const WARNA = [
    "foto/boneka-boneka-custom-5.jpg",
    "foto/custom-custom-bouquet-4.jpg",
    "foto/custom-custom-bouquet-5.jpg",
-   "foto/fresh-contoh-fresh-flower-3.jpg",
-   "foto/koleksi-bunga-16.jpg",
-   "foto/koleksi-bunga-24.jpg",
-   "foto/koleksi-bunga-26.jpg",
-   "foto/koleksi-bunga-27.jpg",
-   "foto/koleksi-snack-12.jpg"
+   "foto/koleksi-bunga-14.jpg",
+   "foto/koleksi-bunga-21.jpg",
+   "foto/koleksi-snack-12.jpg",
+   "foto/koleksi-boneka-03.jpg"
   ]
  }
 ];
@@ -1579,25 +1510,20 @@ const KOLEKSI = [
  {
   "foto": "foto/koleksi-bunga-06.jpg",
   "tag": "bunga",
-  "warna": "hijau"
+  "warna": "peach"
  },
  {
   "foto": "foto/koleksi-bunga-07.jpg",
   "tag": "bunga",
-  "warna": "hijau"
+  "warna": "peach"
  },
  {
   "foto": "foto/koleksi-bunga-08.jpg",
   "tag": "bunga",
-  "warna": "peach"
- },
- {
-  "foto": "foto/koleksi-bunga-09.jpg",
-  "tag": "bunga",
   "warna": "pink"
  },
  {
-  "foto": "foto/koleksi-bunga-10.jpg",
+  "foto": "foto/koleksi-bunga-09.jpg",
   "tag": "bunga",
   "warna": "putih"
  },
@@ -1607,24 +1533,29 @@ const KOLEKSI = [
   "warna": "biru"
  },
  {
-  "foto": "foto/koleksi-bunga-11.jpg",
+  "foto": "foto/koleksi-bunga-10.jpg",
   "tag": "bunga",
   "warna": "merah"
  },
  {
-  "foto": "foto/koleksi-bunga-12.jpg",
-  "tag": "bunga",
-  "warna": "pink"
- },
- {
-  "foto": "foto/koleksi-bunga-13.jpg",
+  "foto": "foto/koleksi-bunga-11.jpg",
   "tag": "bunga",
   "warna": "biru"
  },
  {
-  "foto": "foto/koleksi-bunga-14.jpg",
+  "foto": "foto/koleksi-bunga-12.jpg",
   "tag": "bunga",
   "warna": "putih"
+ },
+ {
+  "foto": "foto/koleksi-bunga-13.jpg",
+  "tag": "bunga",
+  "warna": "putih"
+ },
+ {
+  "foto": "foto/koleksi-bunga-14.jpg",
+  "tag": "bunga",
+  "warna": "hitam"
  },
  {
   "foto": "foto/koleksi-bunga-15.jpg",
@@ -1634,62 +1565,37 @@ const KOLEKSI = [
  {
   "foto": "foto/koleksi-bunga-16.jpg",
   "tag": "bunga",
-  "warna": "hitam"
+  "warna": "peach"
  },
  {
   "foto": "foto/koleksi-bunga-17.jpg",
   "tag": "bunga",
-  "warna": "putih"
+  "warna": "pink"
  },
  {
   "foto": "foto/koleksi-bunga-18.jpg",
   "tag": "bunga",
-  "warna": "peach"
+  "warna": "pink"
  },
  {
   "foto": "foto/koleksi-bunga-19.jpg",
   "tag": "bunga",
-  "warna": "peach"
+  "warna": "pink"
  },
  {
   "foto": "foto/koleksi-bunga-20.jpg",
   "tag": "bunga",
-  "warna": "pink"
+  "warna": "putih"
  },
  {
   "foto": "foto/koleksi-bunga-21.jpg",
   "tag": "bunga",
-  "warna": "pink"
+  "warna": "hitam"
  },
  {
   "foto": "foto/koleksi-bunga-22.jpg",
   "tag": "bunga",
-  "warna": "pink"
- },
- {
-  "foto": "foto/koleksi-bunga-23.jpg",
-  "tag": "bunga",
-  "warna": "putih"
- },
- {
-  "foto": "foto/koleksi-bunga-24.jpg",
-  "tag": "bunga",
-  "warna": "hitam"
- },
- {
-  "foto": "foto/koleksi-bunga-25.jpg",
-  "tag": "bunga",
   "warna": "peach"
- },
- {
-  "foto": "foto/koleksi-bunga-26.jpg",
-  "tag": "bunga",
-  "warna": "hitam"
- },
- {
-  "foto": "foto/koleksi-bunga-27.jpg",
-  "tag": "bunga",
-  "warna": "hitam"
  },
  {
   "foto": "foto/koleksi-snack-03.jpg",
@@ -1749,26 +1655,6 @@ const KOLEKSI = [
  {
   "foto": "foto/koleksi-snack-14.jpg",
   "tag": "snack",
-  "warna": "merah"
- },
- {
-  "foto": "foto/koleksi-snack-15.jpg",
-  "tag": "snack",
-  "warna": "merah"
- },
- {
-  "foto": "foto/koleksi-snack-16.jpg",
-  "tag": "snack",
-  "warna": "pink"
- },
- {
-  "foto": "foto/koleksi-snack-17.jpg",
-  "tag": "snack",
-  "warna": "pink"
- },
- {
-  "foto": "foto/koleksi-snack-18.jpg",
-  "tag": "snack",
   "warna": "coklat"
  },
  {
@@ -1784,6 +1670,6 @@ const KOLEKSI = [
  {
   "foto": "foto/koleksi-boneka-03.jpg",
   "tag": "boneka",
-  "warna": "coklat"
+  "warna": "hitam"
  }
 ];
