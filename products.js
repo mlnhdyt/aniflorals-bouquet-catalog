@@ -18,7 +18,11 @@ const TOKO = {
  "footer": "Aniflorals · Kalianyar, Kapas, Bojonegoro, Jawa Timur",
  "logo": "foto/logo.png",
  "hero": "foto/hero.jpg",
- "catatanUkuran": "Setiap buket dirangkai dengan tangan, jadi ukurannya bisa sedikit berbeda dari foto. Sudut pengambilan foto juga memengaruhi kesan besar-kecilnya. Masih ragu? Tanyakan ke admin, kami bantu pilihkan."
+ "catatanUkuran": "Setiap buket dirangkai dengan tangan, jadi ukurannya bisa sedikit berbeda dari foto. Sudut pengambilan foto juga memengaruhi kesan besar-kecilnya. Masih ragu? Tanyakan ke admin, kami bantu pilihkan.",
+ "reseller": [
+  "Open Reseller & Affiliate",
+  "Mau jualan buket tanpa repot merangkai, atau dapat komisi dari rekomendasi? Gabung jadi reseller atau affiliate Aniflorals. Info syarat dan keuntungannya lewat WhatsApp."
+ ]
 };
 
 const SIZE = [
@@ -81,6 +85,51 @@ const SIZE = [
    "foto/size-extra-large-2.jpg"
   ],
   "ket": "Hampir selebar badan, buket paling besar."
+ }
+];
+
+const MOMEN = [
+ {
+  "id": "wisuda",
+  "label": "Wisuda",
+  "emoji": "🎓",
+  "tanggal": null
+ },
+ {
+  "id": "ultah",
+  "label": "Ulang Tahun",
+  "emoji": "🎂",
+  "tanggal": null
+ },
+ {
+  "id": "sorry",
+  "label": "Sorry Gift",
+  "emoji": "🥺",
+  "tanggal": null
+ },
+ {
+  "id": "guru",
+  "label": "Hari Guru",
+  "emoji": "👩‍🏫",
+  "tanggal": "11-25"
+ },
+ {
+  "id": "ibu",
+  "label": "Hari Ibu",
+  "emoji": "💐",
+  "tanggal": "12-22"
+ },
+ {
+  "id": "natal",
+  "label": "Natal",
+  "emoji": "🎄",
+  "tanggal": "12-25"
+ },
+ {
+  "id": "valentine",
+  "label": "Valentine",
+  "emoji": "💝",
+  "tanggal": "02-14"
  }
 ];
 
@@ -183,6 +232,11 @@ const KATEGORI = [
     ],
     "lain": [],
     "ukuran": "Small – Medium",
+    "momen": [
+     "wisuda",
+     "sorry",
+     "guru"
+    ],
     "tampil": true
    },
    {
@@ -243,6 +297,11 @@ const KATEGORI = [
     ],
     "lain": [],
     "ukuran": "Medium",
+    "momen": [
+     "sorry",
+     "ibu",
+     "valentine"
+    ],
     "tampil": true
    },
    {
@@ -328,6 +387,11 @@ const KATEGORI = [
     ],
     "lain": [],
     "ukuran": "Medium – Large",
+    "momen": [
+     "ibu",
+     "natal",
+     "valentine"
+    ],
     "tampil": true
    },
    {
@@ -343,6 +407,9 @@ const KATEGORI = [
     ],
     "lain": [],
     "ukuran": "Large",
+    "momen": [
+     "valentine"
+    ],
     "tampil": true
    },
    {
@@ -395,6 +462,9 @@ const KATEGORI = [
      "Bentuk bulat dengan hiasan kupu-kupu. Harga sesuai ukuran."
     ],
     "ukuran": "Medium",
+    "momen": [
+     "ibu"
+    ],
     "tampil": true
    }
   ]
@@ -450,6 +520,11 @@ const KATEGORI = [
     ],
     "lain": [],
     "ukuran": "Tiny Mini – Mini",
+    "momen": [
+     "sorry",
+     "guru",
+     "valentine"
+    ],
     "tampil": true
    },
    {
@@ -485,6 +560,10 @@ const KATEGORI = [
     ],
     "lain": [],
     "ukuran": "Tiny Mini",
+    "momen": [
+     "sorry",
+     "valentine"
+    ],
     "tampil": true
    }
   ]
@@ -565,6 +644,10 @@ const KATEGORI = [
     ],
     "lain": [],
     "ukuran": "Small",
+    "momen": [
+     "wisuda",
+     "guru"
+    ],
     "tampil": true
    },
    {
@@ -635,6 +718,11 @@ const KATEGORI = [
     ],
     "lain": [],
     "ukuran": "Small – Medium",
+    "momen": [
+     "wisuda",
+     "ultah",
+     "natal"
+    ],
     "tampil": true
    },
    {
@@ -695,6 +783,10 @@ const KATEGORI = [
     ],
     "lain": [],
     "ukuran": "Medium – Large",
+    "momen": [
+     "ultah",
+     "natal"
+    ],
     "tampil": true
    },
    {
@@ -727,6 +819,9 @@ const KATEGORI = [
      "Juga tersedia: Majestic monarda large Rp 150.000"
     ],
     "ukuran": "Large",
+    "momen": [
+     "ultah"
+    ],
     "tampil": true
    }
   ]
@@ -740,28 +835,26 @@ const KATEGORI = [
   "tampil": true,
   "produk": [
    {
-    "nama": "Snack x flower 55k – 65k",
-    "hargaMin": 55000,
+    "nama": "Snack x flower 65k",
+    "hargaMin": 65000,
     "hargaMax": 65000,
     "foto": [
      {
-      "src": "foto/snackflower-snack-x-flower-55k-65k-1.jpg",
-      "harga": 55000,
-      "ket": ""
-     },
-     {
-      "src": "foto/snackflower-snack-x-flower-55k-65k-2.jpg",
+      "src": "foto/snackflower-snack-x-flower-65k-1.jpg",
       "harga": 65000,
       "ket": ""
      },
      {
-      "src": "foto/snackflower-snack-x-flower-55k-65k-3.jpg",
+      "src": "foto/snackflower-snack-x-flower-65k-2.jpg",
       "harga": 65000,
       "ket": ""
      }
     ],
     "lain": [],
     "ukuran": "Small – Medium",
+    "momen": [
+     "wisuda"
+    ],
     "tampil": true
    },
    {
@@ -822,6 +915,10 @@ const KATEGORI = [
     ],
     "lain": [],
     "ukuran": "Medium – Large",
+    "momen": [
+     "ultah",
+     "natal"
+    ],
     "tampil": true
    },
    {
@@ -847,6 +944,7 @@ const KATEGORI = [
     ],
     "lain": [],
     "ukuran": "Large",
+    "momen": [],
     "tampil": true
    }
   ]
@@ -897,6 +995,9 @@ const KATEGORI = [
     ],
     "lain": [],
     "ukuran": "Small – Medium",
+    "momen": [
+     "wisuda"
+    ],
     "tampil": true
    },
    {
@@ -930,6 +1031,10 @@ const KATEGORI = [
      "Tina Silverqueen x boneka x bunga Rp 155.000"
     ],
     "ukuran": "Medium",
+    "momen": [
+     "wisuda",
+     "valentine"
+    ],
     "tampil": true
    },
    {
@@ -965,6 +1070,7 @@ const KATEGORI = [
     ],
     "lain": [],
     "ukuran": "Small – Medium",
+    "momen": [],
     "tampil": true
    }
   ]
@@ -1037,6 +1143,9 @@ const KATEGORI = [
      "Uang dari kamu atau dari kami, bebas pilih warna."
     ],
     "ukuran": "Small – Large",
+    "momen": [
+     "ultah"
+    ],
     "tampil": true
    }
   ]
@@ -1082,6 +1191,9 @@ const KATEGORI = [
     ],
     "lain": [],
     "ukuran": "Small – Large",
+    "momen": [
+     "ultah"
+    ],
     "tampil": true
    }
   ]
@@ -1132,6 +1244,10 @@ const KATEGORI = [
     ],
     "lain": [],
     "ukuran": "Medium",
+    "momen": [
+     "guru",
+     "ibu"
+    ],
     "tampil": true
    }
   ]
@@ -1229,6 +1345,9 @@ const KATEGORI = [
      "Info harga: mawar fresh 5 tangkai + peacock Rp 150.000; full mawar 10 tangkai Rp 165.000 (20 tangkai Rp 330.000); 100 tangkai mawar Rp 1.500.000 (wajib H-4)."
     ],
     "ukuran": "Medium – Large",
+    "momen": [
+     "ibu"
+    ],
     "tampil": true
    }
   ]
@@ -1288,8 +1407,8 @@ const WARNA = [
    "foto/snack-snack-75k-85k-8.jpg",
    "foto/snack-snack-75k-85k-9.jpg",
    "foto/snack-snack-115k-145k-3.jpg",
-   "foto/snackflower-snack-x-flower-55k-65k-2.jpg",
-   "foto/snackflower-snack-x-flower-55k-65k-3.jpg",
+   "foto/snackflower-snack-x-flower-65k-1.jpg",
+   "foto/snackflower-snack-x-flower-65k-2.jpg",
    "foto/snackflower-snack-x-flower-100k-125k-2.jpg",
    "foto/snackflower-snack-x-flower-100k-125k-3.jpg",
    "foto/snackflower-snack-x-flower-100k-125k-4.jpg",
@@ -1433,7 +1552,6 @@ const WARNA = [
    "foto/snack-snack-30k-37k-9.jpg",
    "foto/snack-snack-30k-37k-12.jpg",
    "foto/snack-snack-50k-60k-7.jpg",
-   "foto/snackflower-snack-x-flower-55k-65k-1.jpg",
    "foto/snackflower-snack-x-flower-100k-125k-8.jpg",
    "foto/custom-custom-bouquet-2.jpg",
    "foto/fresh-contoh-fresh-flower-1.jpg",
