@@ -90,46 +90,41 @@ const SIZE = [
 
 const MOMEN = [
  {
-  "id": "wisuda",
-  "label": "Wisuda",
-  "emoji": "🎓",
-  "tanggal": null
- },
- {
-  "id": "ultah",
-  "label": "Ulang Tahun",
-  "emoji": "🎂",
-  "tanggal": null
- },
- {
-  "id": "sorry",
-  "label": "Sorry Gift",
-  "emoji": "🥺",
-  "tanggal": null
- },
- {
-  "id": "guru",
-  "label": "Hari Guru",
-  "emoji": "👩‍🏫",
-  "tanggal": "11-25"
- },
- {
   "id": "ibu",
   "label": "Hari Ibu",
   "emoji": "💐",
-  "tanggal": "12-22"
+  "tanggal": "12-22",
+  "warnaDulu": []
  },
  {
   "id": "natal",
   "label": "Natal",
   "emoji": "🎄",
-  "tanggal": "12-25"
+  "tanggal": "12-25",
+  "warnaDulu": [
+   "merah"
+  ]
  },
  {
-  "id": "valentine",
-  "label": "Valentine",
-  "emoji": "💝",
-  "tanggal": "02-14"
+  "id": "ultah",
+  "label": "Ulang Tahun",
+  "emoji": "🎂",
+  "tanggal": null,
+  "warnaDulu": []
+ },
+ {
+  "id": "sorry",
+  "label": "Sorry Gift",
+  "emoji": "🥺",
+  "tanggal": null,
+  "warnaDulu": []
+ },
+ {
+  "id": "wisuda",
+  "label": "Wisuda",
+  "emoji": "🎓",
+  "tanggal": null,
+  "warnaDulu": []
  }
 ];
 
@@ -152,91 +147,145 @@ const KATEGORI = [
      {
       "src": "foto/artificial-bouquet-65k-85k-1.jpg",
       "harga": 65000,
-      "ket": "5 tangkai"
+      "ket": "5 tangkai",
+      "warna": "biru",
+      "momen": [
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-2.jpg",
       "harga": 70000,
-      "ket": "6 tangkai"
+      "ket": "6 tangkai",
+      "warna": "biru",
+      "momen": [
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-3.jpg",
       "harga": 70000,
-      "ket": "6 tangkai"
+      "ket": "6 tangkai",
+      "warna": "peach",
+      "momen": [
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-4.jpg",
       "harga": 75000,
-      "ket": "7 tangkai"
+      "ket": "7 tangkai",
+      "warna": "pink",
+      "momen": [
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-5.jpg",
       "harga": 75000,
-      "ket": "7 tangkai"
+      "ket": "7 tangkai",
+      "warna": "putih",
+      "momen": [
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-6.jpg",
       "harga": 75000,
-      "ket": ""
+      "ket": "",
+      "warna": "hitam",
+      "momen": []
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-7.jpg",
       "harga": 75000,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-8.jpg",
       "harga": 75000,
-      "ket": "rose"
+      "ket": "rose",
+      "warna": "pink",
+      "momen": [
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-9.jpg",
       "harga": 75000,
-      "ket": "rose"
+      "ket": "rose",
+      "warna": "putih",
+      "momen": [
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-10.jpg",
       "harga": 80000,
-      "ket": "2 sunflower"
+      "ket": "2 sunflower",
+      "warna": "hitam",
+      "momen": []
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-11.jpg",
       "harga": 80000,
-      "ket": ""
+      "ket": "",
+      "warna": "peach",
+      "momen": [
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-12.jpg",
       "harga": 80000,
-      "ket": "5 tangkai + lampu"
+      "ket": "5 tangkai + lampu",
+      "warna": "peach",
+      "momen": [
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-13.jpg",
       "harga": 80000,
-      "ket": ""
+      "ket": "",
+      "warna": "hijau",
+      "momen": []
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-14.jpg",
       "harga": 80000,
-      "ket": "pretty"
+      "ket": "pretty",
+      "warna": "pink",
+      "momen": [
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-15.jpg",
       "harga": 85000,
-      "ket": "butterfly"
+      "ket": "butterfly",
+      "warna": "pink",
+      "momen": [
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-16.jpg",
       "harga": 85000,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "sorry"
+      ]
      }
     ],
     "lain": [],
     "ukuran": "Small – Medium",
-    "momen": [
-     "wisuda",
-     "sorry",
-     "guru"
-    ],
+    "bestseller": false,
     "tampil": true
    },
    {
@@ -247,61 +296,111 @@ const KATEGORI = [
      {
       "src": "foto/artificial-bouquet-95k-130k-1.jpg",
       "harga": 95000,
-      "ket": "royal queen"
+      "ket": "royal queen",
+      "warna": "putih",
+      "momen": [
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-95k-130k-2.jpg",
       "harga": 95000,
-      "ket": "majesty roses"
+      "ket": "majesty roses",
+      "warna": "pink",
+      "momen": [
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-95k-130k-3.jpg",
       "harga": 100000,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-95k-130k-4.jpg",
       "harga": 115000,
-      "ket": ""
+      "ket": "",
+      "warna": "biru",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-95k-130k-5.jpg",
       "harga": 125000,
-      "ket": "9 mawar"
+      "ket": "9 mawar",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-95k-130k-6.jpg",
       "harga": 125000,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-95k-130k-7.jpg",
       "harga": 125000,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-95k-130k-8.jpg",
       "harga": 125000,
-      "ket": ""
+      "ket": "",
+      "warna": "hitam",
+      "momen": [
+       "ibu",
+       "natal"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-95k-130k-9.jpg",
       "harga": 130000,
-      "ket": ""
+      "ket": "",
+      "warna": "putih",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-95k-130k-10.jpg",
       "harga": 130000,
-      "ket": ""
+      "ket": "",
+      "warna": "hitam",
+      "momen": [
+       "ibu",
+       "natal"
+      ]
      }
     ],
     "lain": [],
     "ukuran": "Medium",
-    "momen": [
-     "sorry",
-     "ibu",
-     "valentine"
-    ],
+    "bestseller": false,
     "tampil": true
    },
    {
@@ -312,86 +411,169 @@ const KATEGORI = [
      {
       "src": "foto/artificial-bouquet-145k-180k-1.jpg",
       "harga": 145000,
-      "ket": "9 mawar + caspea"
+      "ket": "9 mawar + caspea",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-2.jpg",
       "harga": 145000,
-      "ket": "9 mawar + caspea"
+      "ket": "9 mawar + caspea",
+      "warna": "merah",
+      "momen": [
+       "ibu",
+       "natal"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-3.jpg",
       "harga": 145000,
-      "ket": "mawar beludru + caspea"
+      "ket": "mawar beludru + caspea",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-4.jpg",
       "harga": 145000,
-      "ket": "9 mawar + caspea"
+      "ket": "9 mawar + caspea",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-5.jpg",
       "harga": 145000,
-      "ket": ""
+      "ket": "",
+      "warna": "biru",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-6.jpg",
       "harga": 150000,
-      "ket": "big mix flowers"
+      "ket": "big mix flowers",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-7.jpg",
       "harga": 175000,
-      "ket": ""
+      "ket": "",
+      "warna": "kuning",
+      "momen": [
+       "ibu",
+       "natal"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-8.jpg",
       "harga": 175000,
-      "ket": "15 tangkai mawar"
+      "ket": "15 tangkai mawar",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-9.jpg",
       "harga": 175000,
-      "ket": "15 tangkai mawar"
+      "ket": "15 tangkai mawar",
+      "warna": "peach",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-10.jpg",
       "harga": 175000,
-      "ket": "15 tangkai mawar"
+      "ket": "15 tangkai mawar",
+      "warna": "biru",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-11.jpg",
       "harga": 175000,
-      "ket": "15 tangkai mawar"
+      "ket": "15 tangkai mawar",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-12.jpg",
       "harga": 175000,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-13.jpg",
       "harga": 175000,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-14.jpg",
       "harga": 175000,
-      "ket": "fia tulip & roses"
+      "ket": "fia tulip & roses",
+      "warna": "coklat",
+      "momen": [
+       "ibu",
+       "natal"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-15.jpg",
       "harga": 180000,
-      "ket": "15 tangkai mawar"
+      "ket": "15 tangkai mawar",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      }
     ],
     "lain": [],
     "ukuran": "Medium – Large",
-    "momen": [
-     "ibu",
-     "natal",
-     "valentine"
-    ],
+    "bestseller": false,
     "tampil": true
    },
    {
@@ -402,14 +584,18 @@ const KATEGORI = [
      {
       "src": "foto/artificial-bouquet-230k-1.jpg",
       "harga": 230000,
-      "ket": "15 mawar + Beng-Beng"
+      "ket": "15 mawar + Beng-Beng",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      }
     ],
     "lain": [],
     "ukuran": "Large",
-    "momen": [
-     "valentine"
-    ],
+    "bestseller": false,
     "tampil": true
    },
    {
@@ -420,51 +606,95 @@ const KATEGORI = [
      {
       "src": "foto/artificial-round-bouquet-butterfly-1.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-round-bouquet-butterfly-2.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-round-bouquet-butterfly-3.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-round-bouquet-butterfly-4.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "biru",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-round-bouquet-butterfly-5.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "ungu",
+      "momen": [
+       "ibu",
+       "natal"
+      ]
      },
      {
       "src": "foto/artificial-round-bouquet-butterfly-6.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      },
      {
       "src": "foto/artificial-round-bouquet-butterfly-7.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "kuning",
+      "momen": [
+       "ibu",
+       "natal"
+      ]
      },
      {
       "src": "foto/artificial-round-bouquet-butterfly-8.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      }
     ],
     "lain": [
      "Bentuk bulat dengan hiasan kupu-kupu. Harga sesuai ukuran."
     ],
     "ukuran": "Medium",
-    "momen": [
-     "ibu"
-    ],
+    "bestseller": false,
     "tampil": true
    }
   ]
@@ -485,46 +715,56 @@ const KATEGORI = [
      {
       "src": "foto/mini-mini-single-20k-45k-1.jpg",
       "harga": 20000,
-      "ket": "single rose"
+      "ket": "single rose",
+      "warna": "pink",
+      "momen": []
      },
      {
       "src": "foto/mini-mini-single-20k-45k-2.jpg",
       "harga": 20000,
-      "ket": "single"
+      "ket": "single",
+      "warna": "putih",
+      "momen": []
      },
      {
       "src": "foto/mini-mini-single-20k-45k-3.jpg",
       "harga": 30000,
-      "ket": ""
+      "ket": "",
+      "warna": "peach",
+      "momen": []
      },
      {
       "src": "foto/mini-mini-single-20k-45k-4.jpg",
       "harga": 30000,
-      "ket": ""
+      "ket": "",
+      "warna": "merah",
+      "momen": []
      },
      {
       "src": "foto/mini-mini-single-20k-45k-5.jpg",
       "harga": 45000,
-      "ket": ""
+      "ket": "",
+      "warna": "biru",
+      "momen": []
      },
      {
       "src": "foto/mini-mini-single-20k-45k-6.jpg",
       "harga": 45000,
-      "ket": ""
+      "ket": "",
+      "warna": "biru",
+      "momen": []
      },
      {
       "src": "foto/mini-mini-single-20k-45k-7.jpg",
       "harga": 45000,
-      "ket": ""
+      "ket": "",
+      "warna": "biru",
+      "momen": []
      }
     ],
     "lain": [],
     "ukuran": "Tiny Mini – Mini",
-    "momen": [
-     "sorry",
-     "guru",
-     "valentine"
-    ],
+    "bestseller": false,
     "tampil": true
    },
    {
@@ -535,35 +775,42 @@ const KATEGORI = [
      {
       "src": "foto/mini-single-mini-lainnya-1.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "ungu",
+      "momen": []
      },
      {
       "src": "foto/mini-single-mini-lainnya-2.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "putih",
+      "momen": []
      },
      {
       "src": "foto/mini-single-mini-lainnya-3.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": []
      },
      {
       "src": "foto/mini-single-mini-lainnya-4.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "biru",
+      "momen": []
      },
      {
       "src": "foto/mini-single-mini-lainnya-5.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "biru",
+      "momen": []
      }
     ],
     "lain": [],
     "ukuran": "Tiny Mini",
-    "momen": [
-     "sorry",
-     "valentine"
-    ],
+    "bestseller": false,
     "tampil": true
    }
   ]
@@ -582,72 +829,117 @@ const KATEGORI = [
     "hargaMax": 37000,
     "foto": [
      {
+      "src": "foto/snack-snack-30k-37k-12.jpg",
+      "harga": 37000,
+      "ket": "kolokium",
+      "warna": "ungu",
+      "momen": [
+       "wisuda"
+      ]
+     },
+     {
       "src": "foto/snack-snack-30k-37k-1.jpg",
       "harga": 30000,
-      "ket": ""
+      "ket": "",
+      "warna": "hijau",
+      "momen": [
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-30k-37k-2.jpg",
       "harga": 30000,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-30k-37k-3.jpg",
       "harga": 30000,
-      "ket": ""
+      "ket": "",
+      "warna": "peach",
+      "momen": [
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-30k-37k-4.jpg",
       "harga": 30000,
-      "ket": ""
+      "ket": "",
+      "warna": "putih",
+      "momen": [
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-30k-37k-5.jpg",
       "harga": 35000,
-      "ket": ""
+      "ket": "",
+      "warna": "hijau",
+      "momen": [
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-30k-37k-6.jpg",
       "harga": 35000,
-      "ket": "kolokium"
+      "ket": "kolokium",
+      "warna": "peach",
+      "momen": [
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-30k-37k-7.jpg",
       "harga": 35000,
-      "ket": "kolokium"
+      "ket": "kolokium",
+      "warna": "pink",
+      "momen": [
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-30k-37k-8.jpg",
       "harga": 35000,
-      "ket": "kolokium"
+      "ket": "kolokium",
+      "warna": "merah",
+      "momen": [
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-30k-37k-9.jpg",
       "harga": 35000,
-      "ket": "kolokium"
+      "ket": "kolokium",
+      "warna": "ungu",
+      "momen": [
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-30k-37k-10.jpg",
       "harga": 35000,
-      "ket": "kolokium"
+      "ket": "kolokium",
+      "warna": "hijau",
+      "momen": [
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-30k-37k-11.jpg",
       "harga": 35000,
-      "ket": "kolokium"
-     },
-     {
-      "src": "foto/snack-snack-30k-37k-12.jpg",
-      "harga": 37000,
-      "ket": "kolokium"
+      "ket": "kolokium",
+      "warna": "biru",
+      "momen": [
+       "wisuda"
+      ]
      }
     ],
     "lain": [],
     "ukuran": "Small",
-    "momen": [
-     "wisuda",
-     "guru"
-    ],
+    "bestseller": false,
     "tampil": true
    },
    {
@@ -656,73 +948,129 @@ const KATEGORI = [
     "hargaMax": 60000,
     "foto": [
      {
+      "src": "foto/snack-snack-50k-60k-5.jpg",
+      "harga": 50000,
+      "ket": "",
+      "warna": "coklat",
+      "momen": [
+       "ultah",
+       "wisuda"
+      ]
+     },
+     {
       "src": "foto/snack-snack-50k-60k-1.jpg",
       "harga": 50000,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-50k-60k-2.jpg",
       "harga": 50000,
-      "ket": ""
+      "ket": "",
+      "warna": "hitam",
+      "momen": [
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-50k-60k-3.jpg",
       "harga": 50000,
-      "ket": ""
+      "ket": "",
+      "warna": "hitam",
+      "momen": [
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-50k-60k-4.jpg",
       "harga": 50000,
-      "ket": ""
-     },
-     {
-      "src": "foto/snack-snack-50k-60k-5.jpg",
-      "harga": 50000,
-      "ket": ""
+      "ket": "",
+      "warna": "peach",
+      "momen": [
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-50k-60k-6.jpg",
       "harga": 50000,
-      "ket": ""
+      "ket": "",
+      "warna": "merah",
+      "momen": [
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-50k-60k-7.jpg",
       "harga": 50000,
-      "ket": ""
+      "ket": "",
+      "warna": "ungu",
+      "momen": [
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-50k-60k-8.jpg",
       "harga": 50000,
-      "ket": ""
+      "ket": "",
+      "warna": "coklat",
+      "momen": [
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-50k-60k-9.jpg",
       "harga": 55000,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-50k-60k-10.jpg",
       "harga": 55000,
-      "ket": ""
+      "ket": "",
+      "warna": "merah",
+      "momen": [
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-50k-60k-11.jpg",
       "harga": 60000,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-50k-60k-12.jpg",
       "harga": 60000,
-      "ket": ""
+      "ket": "",
+      "warna": "coklat",
+      "momen": [
+       "ultah",
+       "wisuda"
+      ]
      }
     ],
     "lain": [],
     "ukuran": "Small – Medium",
-    "momen": [
-     "wisuda",
-     "ultah",
-     "natal"
-    ],
+    "bestseller": false,
     "tampil": true
    },
    {
@@ -731,62 +1079,119 @@ const KATEGORI = [
     "hargaMax": 85000,
     "foto": [
      {
+      "src": "foto/snack-snack-75k-85k-10.jpg",
+      "harga": 85000,
+      "ket": "",
+      "warna": "biru",
+      "momen": [
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
+     },
+     {
       "src": "foto/snack-snack-75k-85k-1.jpg",
       "harga": 75000,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-75k-85k-2.jpg",
       "harga": 75000,
-      "ket": ""
+      "ket": "",
+      "warna": "merah",
+      "momen": [
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-75k-85k-3.jpg",
       "harga": 75000,
-      "ket": ""
+      "ket": "",
+      "warna": "biru",
+      "momen": [
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-75k-85k-4.jpg",
       "harga": 80000,
-      "ket": "large"
+      "ket": "large",
+      "warna": "biru",
+      "momen": [
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-75k-85k-5.jpg",
       "harga": 80000,
-      "ket": ""
+      "ket": "",
+      "warna": "merah",
+      "momen": [
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-75k-85k-6.jpg",
       "harga": 80000,
-      "ket": "large"
+      "ket": "large",
+      "warna": "pink",
+      "momen": [
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-75k-85k-7.jpg",
       "harga": 85000,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-75k-85k-8.jpg",
       "harga": 85000,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-75k-85k-9.jpg",
       "harga": 85000,
-      "ket": ""
-     },
-     {
-      "src": "foto/snack-snack-75k-85k-10.jpg",
-      "harga": 85000,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      }
     ],
     "lain": [],
     "ukuran": "Medium – Large",
-    "momen": [
-     "ultah",
-     "natal"
-    ],
+    "bestseller": false,
     "tampil": true
    },
    {
@@ -795,33 +1200,55 @@ const KATEGORI = [
     "hargaMax": 145000,
     "foto": [
      {
+      "src": "foto/snack-snack-115k-145k-4.jpg",
+      "harga": 145000,
+      "ket": "",
+      "warna": "peach",
+      "momen": [
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
+     },
+     {
       "src": "foto/snack-snack-115k-145k-1.jpg",
       "harga": 115000,
-      "ket": ""
+      "ket": "",
+      "warna": "merah",
+      "momen": [
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-115k-145k-2.jpg",
       "harga": 125000,
-      "ket": ""
+      "ket": "",
+      "warna": "merah",
+      "momen": [
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snack-snack-115k-145k-3.jpg",
       "harga": 145000,
-      "ket": ""
-     },
-     {
-      "src": "foto/snack-snack-115k-145k-4.jpg",
-      "harga": 145000,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      }
     ],
     "lain": [
      "Juga tersedia: Majestic monarda large Rp 150.000"
     ],
     "ukuran": "Large",
-    "momen": [
-     "ultah"
-    ],
+    "bestseller": false,
     "tampil": true
    }
   ]
@@ -842,19 +1269,25 @@ const KATEGORI = [
      {
       "src": "foto/snackflower-snack-x-flower-65k-1.jpg",
       "harga": 65000,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snackflower-snack-x-flower-65k-2.jpg",
       "harga": 65000,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "wisuda"
+      ]
      }
     ],
     "lain": [],
     "ukuran": "Small – Medium",
-    "momen": [
-     "wisuda"
-    ],
+    "bestseller": false,
     "tampil": true
    },
    {
@@ -865,60 +1298,127 @@ const KATEGORI = [
      {
       "src": "foto/snackflower-snack-x-flower-100k-125k-1.jpg",
       "harga": 100000,
-      "ket": "snack + dried flowers"
+      "ket": "snack + dried flowers",
+      "warna": "biru",
+      "momen": [
+       "ibu",
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snackflower-snack-x-flower-100k-125k-2.jpg",
       "harga": 115000,
-      "ket": "mix M"
+      "ket": "mix M",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snackflower-snack-x-flower-100k-125k-3.jpg",
       "harga": 115000,
-      "ket": "mix M"
+      "ket": "mix M",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snackflower-snack-x-flower-100k-125k-4.jpg",
       "harga": 115000,
-      "ket": "mix M"
+      "ket": "mix M",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snackflower-snack-x-flower-100k-125k-5.jpg",
       "harga": 120000,
-      "ket": ""
+      "ket": "",
+      "warna": "putih",
+      "momen": [
+       "ibu",
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snackflower-snack-x-flower-100k-125k-6.jpg",
       "harga": 120000,
-      "ket": ""
+      "ket": "",
+      "warna": "putih",
+      "momen": [
+       "ibu",
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snackflower-snack-x-flower-100k-125k-7.jpg",
       "harga": 125000,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snackflower-snack-x-flower-100k-125k-8.jpg",
       "harga": 125000,
-      "ket": ""
+      "ket": "",
+      "warna": "ungu",
+      "momen": [
+       "ibu",
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snackflower-snack-x-flower-100k-125k-9.jpg",
       "harga": 125000,
-      "ket": ""
+      "ket": "",
+      "warna": "biru",
+      "momen": [
+       "ibu",
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snackflower-snack-x-flower-100k-125k-10.jpg",
       "harga": 125000,
-      "ket": ""
+      "ket": "",
+      "warna": "biru",
+      "momen": [
+       "ibu",
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      }
     ],
     "lain": [],
     "ukuran": "Medium – Large",
-    "momen": [
-     "ultah",
-     "natal"
-    ],
+    "bestseller": false,
     "tampil": true
    },
    {
@@ -929,22 +1429,44 @@ const KATEGORI = [
      {
       "src": "foto/snackflower-snack-x-flower-135k-155k-1.jpg",
       "harga": 135000,
-      "ket": ""
+      "ket": "",
+      "warna": "putih",
+      "momen": [
+       "ibu",
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snackflower-snack-x-flower-135k-155k-2.jpg",
       "harga": 140000,
-      "ket": ""
+      "ket": "",
+      "warna": "coklat",
+      "momen": [
+       "ibu",
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/snackflower-snack-x-flower-135k-155k-3.jpg",
       "harga": 155000,
-      "ket": "silverqueen"
+      "ket": "silverqueen",
+      "warna": "biru",
+      "momen": [
+       "ibu",
+       "natal",
+       "ultah",
+       "sorry",
+       "wisuda"
+      ]
      }
     ],
     "lain": [],
     "ukuran": "Large",
-    "momen": [],
+    "bestseller": false,
     "tampil": true
    }
   ]
@@ -965,39 +1487,61 @@ const KATEGORI = [
      {
       "src": "foto/boneka-boneka-80k-100k-1.jpg",
       "harga": 80000,
-      "ket": "wisuda"
+      "ket": "wisuda",
+      "warna": "hitam",
+      "momen": [
+       "wisuda"
+      ]
      },
      {
       "src": "foto/boneka-boneka-80k-100k-2.jpg",
       "harga": 80000,
-      "ket": "wisuda"
+      "ket": "wisuda",
+      "warna": "coklat",
+      "momen": [
+       "wisuda"
+      ]
      },
      {
       "src": "foto/boneka-boneka-80k-100k-3.jpg",
       "harga": 80000,
-      "ket": "wisuda"
+      "ket": "wisuda",
+      "warna": "putih",
+      "momen": [
+       "wisuda"
+      ]
      },
      {
       "src": "foto/boneka-boneka-80k-100k-4.jpg",
       "harga": 80000,
-      "ket": "wisuda"
+      "ket": "wisuda",
+      "warna": "hitam",
+      "momen": [
+       "wisuda"
+      ]
      },
      {
       "src": "foto/boneka-boneka-80k-100k-5.jpg",
       "harga": 80000,
-      "ket": "boneka x edelweis"
+      "ket": "boneka x edelweis",
+      "warna": "hijau",
+      "momen": [
+       "wisuda"
+      ]
      },
      {
       "src": "foto/boneka-boneka-80k-100k-6.jpg",
       "harga": 100000,
-      "ket": "1 coklat + boneka + bunga"
+      "ket": "1 coklat + boneka + bunga",
+      "warna": "putih",
+      "momen": [
+       "wisuda"
+      ]
      }
     ],
     "lain": [],
     "ukuran": "Small – Medium",
-    "momen": [
-     "wisuda"
-    ],
+    "bestseller": false,
     "tampil": true
    },
    {
@@ -1008,22 +1552,38 @@ const KATEGORI = [
      {
       "src": "foto/boneka-boneka-115k-155k-1.jpg",
       "harga": 125000,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "wisuda"
+      ]
      },
      {
       "src": "foto/boneka-boneka-115k-155k-2.jpg",
       "harga": 125000,
-      "ket": ""
+      "ket": "",
+      "warna": "coklat",
+      "momen": [
+       "wisuda"
+      ]
      },
      {
       "src": "foto/boneka-boneka-115k-155k-3.jpg",
       "harga": 130000,
-      "ket": ""
+      "ket": "",
+      "warna": "biru",
+      "momen": [
+       "wisuda"
+      ]
      },
      {
       "src": "foto/boneka-boneka-115k-155k-4.jpg",
       "harga": 135000,
-      "ket": ""
+      "ket": "",
+      "warna": "peach",
+      "momen": [
+       "wisuda"
+      ]
      }
     ],
     "lain": [
@@ -1031,10 +1591,7 @@ const KATEGORI = [
      "Tina Silverqueen x boneka x bunga Rp 155.000"
     ],
     "ukuran": "Medium",
-    "momen": [
-     "wisuda",
-     "valentine"
-    ],
+    "bestseller": false,
     "tampil": true
    },
    {
@@ -1045,32 +1602,52 @@ const KATEGORI = [
      {
       "src": "foto/boneka-boneka-custom-1.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "wisuda"
+      ]
      },
      {
       "src": "foto/boneka-boneka-custom-2.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "wisuda"
+      ]
      },
      {
       "src": "foto/boneka-boneka-custom-3.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "coklat",
+      "momen": [
+       "wisuda"
+      ]
      },
      {
       "src": "foto/boneka-boneka-custom-4.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "hitam",
+      "momen": [
+       "wisuda"
+      ]
      },
      {
       "src": "foto/boneka-boneka-custom-5.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "hitam",
+      "momen": [
+       "wisuda"
+      ]
      }
     ],
     "lain": [],
     "ukuran": "Small – Medium",
-    "momen": [],
+    "bestseller": false,
     "tampil": true
    }
   ]
@@ -1091,61 +1668,129 @@ const KATEGORI = [
      {
       "src": "foto/money-money-bouquet-1.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/money-money-bouquet-2.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "biru",
+      "momen": [
+       "ibu",
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/money-money-bouquet-3.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "hijau",
+      "momen": [
+       "ibu",
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/money-money-bouquet-4.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "hijau",
+      "momen": [
+       "ibu",
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/money-money-bouquet-5.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "kuning",
+      "momen": [
+       "ibu",
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/money-money-bouquet-6.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "coklat",
+      "momen": [
+       "ibu",
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/money-money-bouquet-7.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "biru",
+      "momen": [
+       "ibu",
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/money-money-bouquet-8.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "biru",
+      "momen": [
+       "ibu",
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/money-money-bouquet-9.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      },
      {
       "src": "foto/money-money-bouquet-10.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "peach",
+      "momen": [
+       "ibu",
+       "natal",
+       "ultah",
+       "wisuda"
+      ]
      }
     ],
     "lain": [
      "Uang dari kamu atau dari kami, bebas pilih warna."
     ],
     "ukuran": "Small – Large",
-    "momen": [
-     "ultah"
-    ],
+    "bestseller": false,
     "tampil": true
    }
   ]
@@ -1166,34 +1811,52 @@ const KATEGORI = [
      {
       "src": "foto/custom-custom-bouquet-1.jpg",
       "harga": 0,
-      "ket": "makeup"
+      "ket": "makeup",
+      "warna": "putih",
+      "momen": [
+       "ultah"
+      ]
      },
      {
       "src": "foto/custom-custom-bouquet-2.jpg",
       "harga": 0,
-      "ket": "photocard"
+      "ket": "photocard",
+      "warna": "ungu",
+      "momen": [
+       "ultah"
+      ]
      },
      {
       "src": "foto/custom-custom-bouquet-3.jpg",
       "harga": 0,
-      "ket": "photocard"
+      "ket": "photocard",
+      "warna": "hijau",
+      "momen": [
+       "ultah"
+      ]
      },
      {
       "src": "foto/custom-custom-bouquet-4.jpg",
       "harga": 0,
-      "ket": "photocard"
+      "ket": "photocard",
+      "warna": "hitam",
+      "momen": [
+       "ultah"
+      ]
      },
      {
       "src": "foto/custom-custom-bouquet-5.jpg",
       "harga": 0,
-      "ket": "rokok"
+      "ket": "rokok",
+      "warna": "hitam",
+      "momen": [
+       "ultah"
+      ]
      }
     ],
     "lain": [],
     "ukuran": "Small – Large",
-    "momen": [
-     "ultah"
-    ],
+    "bestseller": false,
     "tampil": true
    }
   ]
@@ -1214,40 +1877,70 @@ const KATEGORI = [
      {
       "src": "foto/dried-dried-flowers-90k-115k-1.jpg",
       "harga": 90000,
-      "ket": ""
+      "ket": "",
+      "warna": "putih",
+      "momen": [
+       "sorry"
+      ]
      },
      {
       "src": "foto/dried-dried-flowers-90k-115k-2.jpg",
       "harga": 100000,
-      "ket": ""
+      "ket": "",
+      "warna": "putih",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      },
      {
       "src": "foto/dried-dried-flowers-90k-115k-3.jpg",
       "harga": 100000,
-      "ket": ""
+      "ket": "",
+      "warna": "putih",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      },
      {
       "src": "foto/dried-dried-flowers-90k-115k-4.jpg",
       "harga": 115000,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      },
      {
       "src": "foto/dried-dried-flowers-90k-115k-5.jpg",
       "harga": 115000,
-      "ket": ""
+      "ket": "",
+      "warna": "merah",
+      "momen": [
+       "ibu",
+       "natal"
+      ]
      },
      {
       "src": "foto/dried-dried-flowers-90k-115k-6.jpg",
       "harga": 115000,
-      "ket": ""
+      "ket": "",
+      "warna": "putih",
+      "momen": [
+       "ibu",
+       "natal",
+       "sorry"
+      ]
      }
     ],
     "lain": [],
     "ukuran": "Medium",
-    "momen": [
-     "guru",
-     "ibu"
-    ],
+    "bestseller": false,
     "tampil": true
    }
   ]
@@ -1268,86 +1961,114 @@ const KATEGORI = [
      {
       "src": "foto/fresh-contoh-fresh-flower-1.jpg",
       "harga": 135000,
-      "ket": "2 mawar + krisan + pikok"
+      "ket": "2 mawar + krisan + pikok",
+      "warna": "ungu",
+      "momen": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-2.jpg",
       "harga": 135000,
-      "ket": "2 mawar + krisan + pikok"
+      "ket": "2 mawar + krisan + pikok",
+      "warna": "putih",
+      "momen": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-3.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-4.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "biru",
+      "momen": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-5.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "putih",
+      "momen": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-6.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "peach",
+      "momen": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-7.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-8.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-9.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "ungu",
+      "momen": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-10.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "putih",
+      "momen": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-11.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "putih",
+      "momen": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-12.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-13.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "kuning",
+      "momen": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-14.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "pink",
+      "momen": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-15.jpg",
       "harga": 0,
-      "ket": ""
+      "ket": "",
+      "warna": "coklat",
+      "momen": []
      }
     ],
     "lain": [
      "Info harga: mawar fresh 5 tangkai + peacock Rp 150.000; full mawar 10 tangkai Rp 165.000 (20 tangkai Rp 330.000); 100 tangkai mawar Rp 1.500.000 (wajib H-4)."
     ],
     "ukuran": "Medium – Large",
-    "momen": [
-     "ibu"
-    ],
+    "bestseller": false,
     "tampil": true
    }
   ]
