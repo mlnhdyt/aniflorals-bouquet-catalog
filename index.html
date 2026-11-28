@@ -145,7 +145,7 @@ kat.forEach(function(k){
   });
   h+='</div></section>';
 });
-if(window.PACKAGING&&PACKAGING.length){
+if(PACKAGING.length){
   chipsKatalog+='<a href="#k-packaging">Packaging</a>';
   h+='<section id="k-packaging"><h2>Packaging</h2><p class="sub">Tambahan untuk membungkus hadiahmu.</p><div class="pack">'+
     PACKAGING.map(function(p){return '<div><span>'+esc(p.nama)+'<small>'+esc(p.deskripsi)+'</small></span><b>'+rp(p.harga)+'</b></div>'}).join("")+'</div></section>';
