@@ -107,11 +107,12 @@ footer .soc{margin:10px 0 0}
 @media(min-width:760px){#sg{align-items:center}#sg .box{border-radius:20px}}
 #sg .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px}
 #sg .top button{background:#fff;border:1px solid var(--line);border-radius:50%;width:34px;height:34px;font-size:18px;cursor:pointer}
-#sg .row{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 0 4px}
-#sg .sz{flex:none;width:150px;scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
-#sg .sz img{width:100%;aspect-ratio:3/4;object-fit:cover;cursor:zoom-in}
-#sg .sz b{display:block;padding:8px 10px 0;color:var(--rose-d)}
-#sg .sz small{display:block;padding:0 10px 10px;color:var(--mute);font-size:11.5px;line-height:1.4}
+#sg .row{display:grid;gap:12px;padding:8px 0 4px}
+#sg .sz{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 10px 12px}
+#sg .sz b{display:block;color:var(--rose-d);font-size:15px}
+#sg .sz small{display:block;color:var(--mute);font-size:12px;line-height:1.4;margin-bottom:8px}
+#sg .ph{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory}
+#sg .ph img{flex:none;width:120px;aspect-ratio:3/4;object-fit:cover;border-radius:10px;scroll-snap-align:start;cursor:zoom-in}
 .rev{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}
 .rev img{flex:none;width:200px;border-radius:12px;border:1px solid var(--line);scroll-snap-align:start;cursor:zoom-in;background:#fff}
 </style>
@@ -175,7 +176,7 @@ function labelFoto(f){return (f.harga?rp(f.harga):"")+(f.harga&&f.ket?" · ":"")
 function pesanFoto(k,p,f){return "Halo kak, saya mau pesan "+k.judul+" ("+p.nama+")"+(f&&labelFoto(f)?": "+labelFoto(f):"")}
 var kat=KATEGORI.filter(function(k){return k.tampil!==false&&k.produk.some(function(p){return p.tampil!==false})});
 var chipsKatalog="",h='<div class="info"><div><b>📍 Lokasi:</b> '+esc(TOKO.lokasi)+'</div><div><b>🛵 Order online:</b> '+esc(TOKO.pengiriman)+'</div><div><b>💬 Cara pesan:</b> geser foto, pilih model yang kamu suka, lalu tekan “Pesan lewat WhatsApp”.</div>'+
-  (SIZE.length?'<button class="sgbtn" data-sg>📏 Lihat size guide (Mini – Very Large)</button>':'')+'</div>';
+  (SIZE.length?'<button class="sgbtn" data-sg>📏 Lihat size guide (Tiny Mini – Extra Large)</button>':'')+'</div>';
 kat.forEach(function(k,ki){
   chipsKatalog+='<a class="cat" href="#k-'+esc(k.id)+'"><span class="ph">'+(k.cover?'<img src="'+esc(k.cover)+'" alt="">':EMO[k.id]||"💐")+'</span>'+esc(k.judul)+'</a>';
   h+='<section id="k-'+esc(k.id)+'"><h2>'+esc(k.judul)+'</h2><p class="sub">'+esc(k.sub)+'</p>'+(k.pesan===false?'<div class="warn">⚠️ Kategori ini tidak bisa dipesan langsung lewat katalog.</div>':'')+'<div class="grid">';
@@ -207,7 +208,7 @@ if(REVIEW.length){
 }
 if(TOKO.catatan)h+='<div class="note">'+esc(TOKO.catatan)+'</div>';
 $("p-katalog").innerHTML=h;
-$("sgrow").innerHTML=SIZE.map(function(s){return '<div class="sz"><img loading="lazy" src="'+esc(s.foto)+'" alt="Ukuran '+esc(s.judul)+'"><b>'+esc(s.judul)+'</b><small>'+esc(s.ket)+'</small></div>'}).join("");
+$("sgrow").innerHTML=SIZE.map(function(s){var f=[].concat(s.foto);return '<div class="sz"><b>'+esc(s.judul)+'</b><small>'+esc(s.ket)+'</small><div class="ph">'+f.map(function(x){return '<img loading="lazy" src="'+esc(x)+'" alt="Contoh ukuran '+esc(s.judul)+'">'}).join("")+'</div></div>'}).join("");
 
 /* ---------- Tema warna ---------- */
 var chipsWarna="",w='<p class="intro2">Pilih tema warna kertas buket. Semua jenis buket bisa dibuat dengan tema ini, tulis saja tema pilihanmu saat pesan.</p>';
@@ -259,7 +260,7 @@ var lb=$("lb");
 document.addEventListener("click",function(e){
   if(e.target.closest("[data-sg]")){$("sg").classList.add("on");return}
   if(e.target===$("sg")||e.target.closest("#sg .top button")){$("sg").classList.remove("on");return}
-  var im=e.target.closest(".car img,.strip img,.gal img,.rev img,#sg .sz img");
+  var im=e.target.closest(".car img,.strip img,.gal img,.rev img,#sg .ph img");
   if(im){lb.querySelector("img").src=im.src;lb.classList.add("on");return}
   if(e.target===lb||e.target.closest("#lb button"))lb.classList.remove("on");
 });

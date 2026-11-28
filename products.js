@@ -22,33 +22,63 @@ const TOKO = {
 
 const SIZE = [
  {
+  "id": "tiny-mini",
+  "judul": "Tiny Mini",
+  "foto": [
+   "foto/mini-single-mini-lainnya-4.jpg",
+   "foto/mini-single-mini-lainnya-3.jpg",
+   "foto/mini-mini-single-20k-45k-1.jpg"
+  ],
+  "ket": "Single / satu tangkai, cukup digenggam satu tangan."
+ },
+ {
   "id": "mini",
   "judul": "Mini",
-  "foto": "foto/mini-mini-single-20k-45k-4.jpg",
-  "ket": "Pas digenggam satu tangan."
+  "foto": [
+   "foto/mini-mini-single-20k-45k-4.jpg",
+   "foto/mini-mini-single-20k-45k-7.jpg",
+   "foto/mini-mini-single-20k-45k-5.jpg"
+  ],
+  "ket": "Buket kecil, digenggam satu tangan."
  },
  {
   "id": "small",
   "judul": "Small",
-  "foto": "foto/size-small.jpg",
-  "ket": "Kira-kira selebar dada."
+  "foto": [
+   "foto/size-small-1.jpg",
+   "foto/size-small-2.jpg",
+   "foto/size-small-3.jpg"
+  ],
+  "ket": "Ramping, kira-kira setinggi dada."
  },
  {
   "id": "medium",
   "judul": "Medium",
-  "foto": "foto/snack-snack-50k-60k-1.jpg",
+  "foto": [
+   "foto/size-medium-1.jpg",
+   "foto/snack-snack-50k-60k-1.jpg",
+   "foto/snack-snack-30k-37k-7.jpg"
+  ],
   "ket": "Menutupi dada sampai perut."
  },
  {
   "id": "large",
   "judul": "Large",
-  "foto": "foto/artificial-bouquet-145k-180k-11.jpg",
+  "foto": [
+   "foto/artificial-bouquet-145k-180k-11.jpg",
+   "foto/size-large-2.jpg",
+   "foto/snack-snack-75k-85k-4.jpg",
+   "foto/artificial-bouquet-145k-180k-6.jpg"
+  ],
   "ket": "Menutupi badan bagian atas, dipeluk dua tangan."
  },
  {
-  "id": "very-large",
-  "judul": "Very Large",
-  "foto": "foto/size-very-large.jpg",
+  "id": "extra-large",
+  "judul": "Extra Large",
+  "foto": [
+   "foto/size-extra-large-1.jpg",
+   "foto/size-extra-large-2.jpg"
+  ],
   "ket": "Hampir selebar badan, buket paling besar."
  }
 ];
