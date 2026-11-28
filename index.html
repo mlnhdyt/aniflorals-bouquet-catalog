@@ -1,75 +1,86 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bouquet By Melan</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bouquet by Melan — Katalog Harga</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--rose:#c2527a;--rose-d:#9c3a5e;--blush:#fde8ef;--cream:#fffaf6;--ink:#3a2a31;--mute:#7d6a72;--line:#f1d9e1;--wa:#1faa59}
+*{box-sizing:border-box;margin:0}
+body{font-family:'Poppins',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
+header{background:linear-gradient(160deg,#fde8ef,#fff3e8);text-align:center;padding:48px 20px 36px;border-bottom:1px solid var(--line)}
+header .tag{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--rose)}
+header h1{font-family:'Playfair Display',serif;font-size:clamp(32px,7vw,52px);color:var(--rose-d);margin:6px 0}
+header p{color:var(--mute);max-width:520px;margin:0 auto 20px}
+.btn{display:inline-block;background:var(--wa);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 22px;border-radius:999px}
+.btn:hover{filter:brightness(.95)}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,250,246,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);display:flex;gap:8px;overflow-x:auto;padding:10px 16px;justify-content:center}
+nav a{white-space:nowrap;font-size:13px;color:var(--rose-d);text-decoration:none;background:var(--blush);padding:6px 14px;border-radius:999px}
+main{max-width:980px;margin:0 auto;padding:12px 18px 90px}
+section{padding-top:34px;scroll-margin-top:50px}
+h2{font-family:'Playfair Display',serif;font-size:26px;color:var(--rose-d);margin-bottom:4px}
+.sub{font-size:13px;color:var(--mute);margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.pic{height:130px;display:flex;align-items:center;justify-content:center;font-size:54px}
+.pic.foto{height:240px;padding:0}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.name{font-weight:600;font-size:16px}
+.desc{font-size:13px;color:var(--mute);flex:1}
+.price{font-family:'Playfair Display',serif;font-size:22px;color:var(--rose-d);font-weight:700}
+.order{display:block;text-align:center;text-decoration:none;font-size:13px;font-weight:600;color:var(--wa);border:1.5px solid var(--wa);border-radius:999px;padding:8px;margin-top:4px}
+.order:hover{background:var(--wa);color:#fff}
+.note{margin-top:34px;background:var(--blush);border-radius:16px;padding:16px 18px;font-size:13px;color:var(--rose-d)}
+footer{text-align:center;color:var(--mute);font-size:12px;padding:0 20px 40px}
+.fab{position:fixed;right:16px;bottom:16px;z-index:9;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+@media print{nav,.fab,.order{display:none}.card{break-inside:avoid}section{break-inside:avoid;padding-top:18px}h2,.sub{break-after:avoid}header{padding:28px 20px 22px}.pic{height:90px;font-size:40px}.pic.foto{height:170px}.note{break-inside:avoid}.grid{grid-template-columns:repeat(3,1fr)}main{max-width:none}}
+</style>
 </head>
 <body>
-  <header>
-    <h1>Bouquet By Melan</h1>
-    <p>Katalog Bouquet & Hampers Bojonegoro</p>
-  </header>
-<h2>Bouquet Snack</h2>
-<section class="catalog">
-  <div class="item">
-    <img src="img/snack-01.jpg" alt="Bouquet Snack 1">
-    <h3>Bouquet Snack</h3>
-    <p>Rp50.000</p>
-    <a class="btn" href="https://wa.me/6287857647325?text=Halo%20saya%20mau%20pesan%20Bouquet%20Snack%201%20(Rp50.000)%0ALink%20foto:%20https://aniflorals-bouquet-katalog.vercel.app/img/snack-01.jpg" target="_blank">Pesan via WhatsApp</a>
-  </div>
-  <div class="item">
-    <img src="img/snack-02.jpg" alt="Bouquet Snack 2">
-    <h3>Bouquet Snack</h3>
-    <p>Rp60.000</p>
-    <a class="btn" href="https://wa.me/6287857647325?text=Halo%20saya%20mau%20pesan%20Bouquet%20Snack%202%20(Rp60.000)%0ALink%20foto:%20https://aniflorals-bouquet-katalog.vercel.app/img/snack-02.jpg" target="_blank">Pesan via WhatsApp</a>
-  </div>
-  <!-- lanjutkan sampai snack-30 -->
-</section>
+<header>
+  <div class="tag" id="tagline"></div>
+  <h1 id="nama"></h1>
+  <p id="intro"></p>
+  <a class="btn" id="top-wa" target="_blank" rel="noopener" href="#">Chat WhatsApp</a>
+</header>
+<nav id="menu"></nav>
+<main id="app"></main>
+<footer id="footer"></footer>
+<a class="btn fab" id="fab-wa" target="_blank" rel="noopener" href="#">Pesan via WhatsApp</a>
 
-<h2>Bouquet Uang</h2>
-<section class="catalog">
-  <!-- isi 30 foto bouquet uang -->
-</section>
-
-<h2>Bouquet Bunga Artificial</h2>
-<section class="catalog">
-  <!-- isi 30 foto artificial -->
-</section>
-
-<h2>Bouquet Bunga Kering</h2>
-<section class="catalog">
-  <!-- isi 30 foto kering -->
-</section>
-
-  <main class="catalog">
-    <div class="item">
-      <img src="img/bouquet-snack.jpg" alt="Bouquet Snack">
-      <h3>Bouquet Snack</h3>
-      <p>Mulai Rp50.000</p>
-    </div>
-    <div class="item">
-      <img src="img/bouquet-boneka.jpg" alt="Bouquet Boneka">
-      <h3>Bouquet Boneka</h3>
-      <p>Mulai Rp70.000</p>
-    </div>
-    <div class="item">
-      <img src="img/bouquet-uang.jpg" alt="Bouquet Uang">
-      <h3>Bouquet Uang</h3>
-      <p>Custom sesuai permintaan</p>
-    </div>
-  </main>
-
-  <footer>
-    <p>Pesan via WhatsApp: 
-      <a href="https://wa.me/6287857647325">0878-5764-7325</a>
-    </p>
-    <p>Shopee: 
-      <a href="https://shopee.co.id/aniflorals">Klik Disini</a>
-    </p>
-  </footer>
+<script src="products.js"></script>
+<script>
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function rp(x){return "Rp "+Number(x).toLocaleString("id-ID")}
+function wa(t){return "https://wa.me/"+TOKO.wa+"?text="+encodeURIComponent(t)}
+document.title=TOKO.nama+" — Katalog Harga";
+document.getElementById("tagline").textContent=TOKO.tagline;
+document.getElementById("nama").textContent=TOKO.nama;
+document.getElementById("intro").textContent=TOKO.intro;
+document.getElementById("footer").textContent=TOKO.footer;
+var hi=wa("Halo kak, saya mau tanya katalog "+TOKO.nama);
+document.getElementById("top-wa").href=hi;document.getElementById("fab-wa").href=hi;
+var menu="",html="";
+KATEGORI.filter(function(k){return k.tampil!==false}).forEach(function(k){
+  var items=k.produk.filter(function(p){return p.tampil!==false});
+  if(!items.length)return;
+  menu+='<a href="#'+esc(k.id)+'">'+esc(k.judul)+'</a>';
+  html+='<section id="'+esc(k.id)+'"><h2>'+esc(k.judul)+'</h2><p class="sub">'+esc(k.sub||"")+'</p><div class="grid">';
+  items.forEach(function(p){
+    var pic=p.foto?'<div class="pic foto"><img loading="lazy" src="'+esc(p.foto)+'" alt="'+esc(p.nama)+'"></div>'
+                  :'<div class="pic" style="background:'+esc(k.warna||"#fde8ef")+'">'+(p.emoji||"💐")+'</div>';
+    html+='<div class="card">'+pic+'<div class="body"><div class="name">'+esc(p.nama)+'</div><div class="desc">'+esc(p.deskripsi||"")+'</div><div class="price">'+rp(p.harga)+'</div>'+
+      '<a class="order" target="_blank" rel="noopener" href="'+wa("Halo kak, saya mau pesan: "+p.nama+" ("+rp(p.harga)+")")+'">Pesan lewat WhatsApp</a></div></div>';
+  });
+  html+='</div></section>';
+});
+if(TOKO.catatan)html+='<div class="note">'+esc(TOKO.catatan)+'</div>';
+document.getElementById("menu").innerHTML=menu;
+document.getElementById("app").innerHTML=html;
+</script>
 </body>
 </html>
-
-
