@@ -71,6 +71,7 @@ h2{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:700;color:v
 .order{display:block;text-align:center;text-decoration:none;font-size:12.5px;font-weight:600;color:var(--wa);border:1.5px solid var(--wa);border-radius:999px;padding:7px 6px;margin-top:auto}
 .body .order{margin-top:auto}.body .price+.desc,.body .desc+.order{margin-top:2px}
 .body>.price{margin-bottom:6px}
+.tagl{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:16.5px;line-height:1.35;color:var(--rose);margin:2px 0 10px}
 #momview{display:none}#momview.on{display:block}
 .mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:14px}
 @media(max-width:520px){.mgrid{grid-template-columns:1fr 1fr;gap:10px}}
@@ -202,11 +203,20 @@ $("footer").innerHTML='<img src="'+esc(TOKO.logo)+'" alt="">'+esc(TOKO.footer)+'
 
 /* ---------- Katalog ---------- */
 function rentang(p){
-  if(!p.hargaMin)return '<div class="price ask">Tanya harga</div>';
+  if(!p.hargaMin)return '';
   return '<div class="price">'+rp(p.hargaMin)+(p.hargaMax>p.hargaMin?' – '+Number(p.hargaMax).toLocaleString("id-ID"):'')+'</div>';
 }
 function labelFoto(f){return (f.harga?rp(f.harga):"")+(f.harga&&f.ket?" · ":"")+(f.ket||"")}
 function pesanFoto(k,p,f){return "Halo kak, saya mau pesan "+k.judul+" ("+p.nama+")"+(f&&labelFoto(f)?": "+labelFoto(f):"")}
+function tileHTML(k,p,f,label,extra){
+  var bisa=k.pesan!==false;
+  return '<div class="tile"><img loading="lazy" src="'+esc(f.src)+'" alt="'+esc(k.judul+' '+p.nama)+'"><div class="b"><div class="k">'+esc(label)+'</div>'+
+    '<div class="n">'+esc(f.ket?f.ket.charAt(0).toUpperCase()+f.ket.slice(1):p.nama)+'</div>'+
+    (p.ukuran?'<button class="size" data-sg>📏 '+esc(p.ukuran)+'</button>':'')+
+    (f.harga?'<div class="price">'+rp(f.harga)+'</div>':'')+
+    (bisa?'<a class="order" target="_blank" rel="noopener" href="'+wa(pesanFoto(k,p,f)+(extra||''))+'">Pesan</a>':'<span class="order off">Pre-order · tanya WA</span>')+
+    '</div></div>';
+}
 var kat=KATEGORI.filter(function(k){return k.tampil!==false&&k.produk.some(function(p){return p.tampil!==false})});
 var chipsKatalog="",h='<div class="info"><div><b>📍 Lokasi:</b> '+esc(TOKO.lokasi)+'</div><div><b>🛵 Order online:</b> '+esc(TOKO.pengiriman)+'</div><div><b>💬 Cara pesan:</b> geser foto, pilih model yang kamu suka, lalu tekan “Pesan lewat WhatsApp”.</div>'+
   (SIZE.length?'<button class="sgbtn" data-sg>📏 Lihat size guide (Tiny Mini – Extra Large)</button>':'')+'</div>';
@@ -217,7 +227,11 @@ if(evts.length)h+='<div class="evt">'+evts.map(function(x){return '<button data-
 if(MOMEN.length)h+='<div class="momt">Cari berdasarkan momen</div><div class="mom"><button class="on" data-mom="">Semua</button>'+MOMEN.map(function(m){return '<button data-mom="'+esc(m.id)+'">'+m.emoji+' '+esc(m.label)+'</button>'}).join('')+'</div><div class="momnote" id="momnote"></div><div id="momview"></div><div id="katview">';
 kat.forEach(function(k,ki){
   chipsKatalog+='<a class="cat" href="#k-'+esc(k.id)+'"><span class="ph">'+(k.cover?'<img src="'+esc(k.cover)+'" alt="">':EMO[k.id]||"💐")+'</span>'+esc(k.judul)+'</a>';
-  h+='<section id="k-'+esc(k.id)+'"><h2>'+esc(k.judul)+'</h2><p class="sub">'+esc(k.sub)+'</p>'+(k.pesan===false?'<div class="warn">⚠️ Kategori ini tidak bisa dipesan langsung lewat katalog.</div>':'')+'<div class="grid">';
+  h+='<section id="k-'+esc(k.id)+'"><h2>'+esc(k.judul)+'</h2><p class="sub">'+esc(k.sub)+'</p>'+(k.pesan===false?'<div class="warn">⚠️ Kategori ini tidak bisa dipesan langsung lewat katalog.</div>':'')+(k.produk.filter(function(p){return p.tampil!==false}).length<4?'<div class="mgrid">'+[].concat.apply([],k.produk.filter(function(p){return p.tampil!==false}).map(function(p){
+    return (p.foto||[]).map(function(f){return tileHTML(k,p,f,p.nama)})})).join('')+'</div>'+
+    k.produk.filter(function(p){return p.tampil!==false&&(p.lain||[]).length}).map(function(p){return (p.lain||[]).map(function(t){return '<p class="sub" style="margin-top:10px">'+esc(t)+'</p>'}).join('')}).join(''):'')+
+  '<div class="grid">';
+  if(k.produk.filter(function(p){return p.tampil!==false}).length<4){h+='</div></section>';return}
   k.produk.filter(function(p){return p.tampil!==false}).forEach(function(p,pi){
     var f=p.foto||[],pic,id=ki+"-"+pi;
     if(f.length){
@@ -232,7 +246,7 @@ kat.forEach(function(k,ki){
            :'<a class="order" id="o-'+id+'" target="_blank" rel="noopener" href="'+wa(pesanFoto(k,p,f[0]))+'">Pesan lewat WhatsApp</a>';
     var uk=p.ukuran?'<button class="size" data-sg title="Lihat size guide">📏 '+esc(p.ukuran)+'</button>':'';
     var bs=p.bestseller?'<span class="bdg">⭐ Best Seller</span>':'';
-    h+='<div class="card">'+(bs?'<div style="position:relative">'+bs+pic+'</div>':pic)+'<div class="body"><div class="name">'+esc(p.nama)+'</div>'+uk+rentang(p)+lain+btn+'</div></div>';
+    h+='<div class="card">'+(bs?'<div style="position:relative">'+bs+pic+'</div>':pic)+'<div class="body"><div class="name">'+esc(p.nama)+'</div>'+uk+rentang(p)+(p.tagline?'<div class="tagl">'+esc(p.tagline)+'</div>':'')+lain+btn+'</div></div>';
   });
   h+='</div></section>';
 });
@@ -320,15 +334,10 @@ function setMomen(id){
     if((f.momen||[]).indexOf(id)>=0)list.push({k:k,p:p,f:f})})})});
   var pref=m.warnaDulu||[];
   list.sort(function(a,b){return (pref.indexOf(b.f.warna)>=0)-(pref.indexOf(a.f.warna)>=0)});
-  n.innerHTML=list.length+' pilihan untuk '+m.emoji+' '+esc(m.label)+'. <a data-mom="">Kembali ke semua katalog</a>';n.classList.add('on');
-  v.innerHTML='<div class="mgrid">'+list.map(function(x){
-    var bisa=x.k.pesan!==false;
-    return '<div class="tile"><img loading="lazy" src="'+esc(x.f.src)+'" alt="'+esc(x.k.judul+' '+x.p.nama)+'"><div class="b"><div class="k">'+esc(x.k.judul)+'</div>'+
-      '<div class="n">'+esc(x.f.ket?x.f.ket.charAt(0).toUpperCase()+x.f.ket.slice(1):x.p.nama)+'</div>'+
-      (x.p.ukuran?'<button class="size" data-sg>📏 '+esc(x.p.ukuran)+'</button>':'')+
-      (x.f.harga?'<div class="price">'+rp(x.f.harga)+'</div>':'<div class="price ask">Tanya harga</div>')+
-      (bisa?'<a class="order" target="_blank" rel="noopener" href="'+wa(pesanFoto(x.k,x.p,x.f)+' — untuk '+m.label)+'">Pesan</a>':'<span class="order off">Pre-order · tanya WA</span>')+
-      '</div></div>'}).join('')+'</div>';
+  if(m.maks){var grp=[],seen={};list.forEach(function(x){var key=x.k.id+'|'+x.p.nama;if(!seen[key]){seen[key]=[];grp.push(seen[key])}seen[key].push(x)});
+    var out=[];for(var r=0;out.length<m.maks&&grp.some(function(g){return g[r]});r++)grp.forEach(function(g){if(g[r]&&out.length<m.maks)out.push(g[r])});list=out}
+  n.innerHTML=(m.maks?'Rekomendasi ':'')+list.length+' pilihan '+(m.maks?'untuk ':'')+m.emoji+' '+esc(m.label)+'. <a data-mom="">Kembali ke semua katalog</a>';n.classList.add('on');
+  v.innerHTML='<div class="mgrid">'+list.map(function(x){return tileHTML(x.k,x.p,x.f,x.k.judul,' — untuk '+m.label)}).join('')+'</div>';
   v.classList.add('on');kv.style.display='none';
 }
 document.addEventListener('click',function(e){var b=e.target.closest('[data-mom]');if(!b)return;e.preventDefault();setMomen(b.dataset.mom);var t=document.querySelector('.momt');if(t)window.scrollTo({top:t.getBoundingClientRect().top+window.scrollY-160,behavior:'smooth'})});

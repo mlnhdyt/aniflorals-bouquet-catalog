@@ -94,7 +94,8 @@ const MOMEN = [
   "label": "Hari Ibu",
   "emoji": "💐",
   "tanggal": "12-22",
-  "warnaDulu": []
+  "warnaDulu": [],
+  "maks": 10
  },
  {
   "id": "natal",
@@ -103,28 +104,40 @@ const MOMEN = [
   "tanggal": "12-25",
   "warnaDulu": [
    "merah"
-  ]
+  ],
+  "maks": 10
  },
  {
   "id": "ultah",
   "label": "Ulang Tahun",
   "emoji": "🎂",
   "tanggal": null,
-  "warnaDulu": []
+  "warnaDulu": [],
+  "maks": 10
  },
  {
   "id": "sorry",
   "label": "Sorry Gift",
   "emoji": "🥺",
   "tanggal": null,
-  "warnaDulu": []
+  "warnaDulu": [],
+  "maks": 10
  },
  {
   "id": "wisuda",
   "label": "Wisuda",
   "emoji": "🎓",
   "tanggal": null,
-  "warnaDulu": []
+  "warnaDulu": [],
+  "maks": 10
+ },
+ {
+  "id": "budget",
+  "label": "Budget Friendly",
+  "emoji": "💸",
+  "tanggal": null,
+  "warnaDulu": [],
+  "maks": 0
  }
 ];
 
@@ -150,7 +163,7 @@ const KATEGORI = [
       "ket": "5 tangkai",
       "warna": "biru",
       "momen": [
-       "sorry"
+       "budget"
       ]
      },
      {
@@ -159,7 +172,7 @@ const KATEGORI = [
       "ket": "6 tangkai",
       "warna": "biru",
       "momen": [
-       "sorry"
+       "budget"
       ]
      },
      {
@@ -168,7 +181,7 @@ const KATEGORI = [
       "ket": "6 tangkai",
       "warna": "peach",
       "momen": [
-       "sorry"
+       "budget"
       ]
      },
      {
@@ -177,7 +190,7 @@ const KATEGORI = [
       "ket": "7 tangkai",
       "warna": "pink",
       "momen": [
-       "sorry"
+       "budget"
       ]
      },
      {
@@ -186,7 +199,7 @@ const KATEGORI = [
       "ket": "7 tangkai",
       "warna": "putih",
       "momen": [
-       "sorry"
+       "budget"
       ]
      },
      {
@@ -194,7 +207,9 @@ const KATEGORI = [
       "harga": 75000,
       "ket": "",
       "warna": "hitam",
-      "momen": []
+      "momen": [
+       "budget"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-7.jpg",
@@ -202,7 +217,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "pink",
       "momen": [
-       "sorry"
+       "budget"
       ]
      },
      {
@@ -211,7 +226,7 @@ const KATEGORI = [
       "ket": "rose",
       "warna": "pink",
       "momen": [
-       "sorry"
+       "budget"
       ]
      },
      {
@@ -220,7 +235,7 @@ const KATEGORI = [
       "ket": "rose",
       "warna": "putih",
       "momen": [
-       "sorry"
+       "budget"
       ]
      },
      {
@@ -228,7 +243,9 @@ const KATEGORI = [
       "harga": 80000,
       "ket": "2 sunflower",
       "warna": "hitam",
-      "momen": []
+      "momen": [
+       "budget"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-11.jpg",
@@ -236,7 +253,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "peach",
       "momen": [
-       "sorry"
+       "budget"
       ]
      },
      {
@@ -245,7 +262,7 @@ const KATEGORI = [
       "ket": "5 tangkai + lampu",
       "warna": "peach",
       "momen": [
-       "sorry"
+       "budget"
       ]
      },
      {
@@ -253,7 +270,9 @@ const KATEGORI = [
       "harga": 80000,
       "ket": "",
       "warna": "hijau",
-      "momen": []
+      "momen": [
+       "budget"
+      ]
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-14.jpg",
@@ -261,7 +280,7 @@ const KATEGORI = [
       "ket": "pretty",
       "warna": "pink",
       "momen": [
-       "sorry"
+       "budget"
       ]
      },
      {
@@ -270,7 +289,7 @@ const KATEGORI = [
       "ket": "butterfly",
       "warna": "pink",
       "momen": [
-       "sorry"
+       "budget"
       ]
      },
      {
@@ -279,13 +298,14 @@ const KATEGORI = [
       "ket": "",
       "warna": "pink",
       "momen": [
-       "sorry"
+       "budget"
       ]
      }
     ],
     "lain": [],
     "ukuran": "Small – Medium",
     "bestseller": false,
+    "tagline": "Manis dan simpel, pas untuk kejutan kecil.",
     "tampil": true
    },
    {
@@ -299,7 +319,7 @@ const KATEGORI = [
       "ket": "royal queen",
       "warna": "putih",
       "momen": [
-       "sorry"
+       "budget"
       ]
      },
      {
@@ -308,7 +328,7 @@ const KATEGORI = [
       "ket": "majesty roses",
       "warna": "pink",
       "momen": [
-       "sorry"
+       "budget"
       ]
      },
      {
@@ -401,6 +421,7 @@ const KATEGORI = [
     "lain": [],
     "ukuran": "Medium",
     "bestseller": false,
+    "tagline": "Best for anniversary dan hari spesial.",
     "tampil": true
    },
    {
@@ -574,6 +595,7 @@ const KATEGORI = [
     "lain": [],
     "ukuran": "Medium – Large",
     "bestseller": false,
+    "tagline": "Mewah dan berkesan, untuk momen yang tak terlupa.",
     "tampil": true
    },
    {
@@ -596,6 +618,7 @@ const KATEGORI = [
     "lain": [],
     "ukuran": "Large",
     "bestseller": false,
+    "tagline": "Statement bouquet untuk orang paling tersayang.",
     "tampil": true
    },
    {
@@ -608,86 +631,56 @@ const KATEGORI = [
       "harga": 0,
       "ket": "",
       "warna": "pink",
-      "momen": [
-       "ibu",
-       "natal",
-       "sorry"
-      ]
+      "momen": []
      },
      {
       "src": "foto/artificial-round-bouquet-butterfly-2.jpg",
       "harga": 0,
       "ket": "",
       "warna": "pink",
-      "momen": [
-       "ibu",
-       "natal",
-       "sorry"
-      ]
+      "momen": []
      },
      {
       "src": "foto/artificial-round-bouquet-butterfly-3.jpg",
       "harga": 0,
       "ket": "",
       "warna": "pink",
-      "momen": [
-       "ibu",
-       "natal",
-       "sorry"
-      ]
+      "momen": []
      },
      {
       "src": "foto/artificial-round-bouquet-butterfly-4.jpg",
       "harga": 0,
       "ket": "",
       "warna": "biru",
-      "momen": [
-       "ibu",
-       "natal",
-       "sorry"
-      ]
+      "momen": []
      },
      {
       "src": "foto/artificial-round-bouquet-butterfly-5.jpg",
       "harga": 0,
       "ket": "",
       "warna": "ungu",
-      "momen": [
-       "ibu",
-       "natal"
-      ]
+      "momen": []
      },
      {
       "src": "foto/artificial-round-bouquet-butterfly-6.jpg",
       "harga": 0,
       "ket": "",
       "warna": "pink",
-      "momen": [
-       "ibu",
-       "natal",
-       "sorry"
-      ]
+      "momen": []
      },
      {
       "src": "foto/artificial-round-bouquet-butterfly-7.jpg",
       "harga": 0,
       "ket": "",
       "warna": "kuning",
-      "momen": [
-       "ibu",
-       "natal"
-      ]
+      "momen": []
      },
      {
       "src": "foto/artificial-round-bouquet-butterfly-8.jpg",
       "harga": 0,
       "ket": "",
       "warna": "pink",
-      "momen": [
-       "ibu",
-       "natal",
-       "sorry"
-      ]
+      "momen": []
      }
     ],
     "lain": [
@@ -695,6 +688,7 @@ const KATEGORI = [
     ],
     "ukuran": "Medium",
     "bestseller": false,
+    "tagline": "Bulat cantik dengan kupu-kupu yang menari.",
     "tampil": true
    }
   ]
@@ -717,54 +711,69 @@ const KATEGORI = [
       "harga": 20000,
       "ket": "single rose",
       "warna": "pink",
-      "momen": []
+      "momen": [
+       "budget"
+      ]
      },
      {
       "src": "foto/mini-mini-single-20k-45k-2.jpg",
       "harga": 20000,
       "ket": "single",
       "warna": "putih",
-      "momen": []
+      "momen": [
+       "budget"
+      ]
      },
      {
       "src": "foto/mini-mini-single-20k-45k-3.jpg",
       "harga": 30000,
       "ket": "",
       "warna": "peach",
-      "momen": []
+      "momen": [
+       "budget"
+      ]
      },
      {
       "src": "foto/mini-mini-single-20k-45k-4.jpg",
       "harga": 30000,
       "ket": "",
       "warna": "merah",
-      "momen": []
+      "momen": [
+       "budget"
+      ]
      },
      {
       "src": "foto/mini-mini-single-20k-45k-5.jpg",
       "harga": 45000,
       "ket": "",
       "warna": "biru",
-      "momen": []
+      "momen": [
+       "budget"
+      ]
      },
      {
       "src": "foto/mini-mini-single-20k-45k-6.jpg",
       "harga": 45000,
       "ket": "",
       "warna": "biru",
-      "momen": []
+      "momen": [
+       "budget"
+      ]
      },
      {
       "src": "foto/mini-mini-single-20k-45k-7.jpg",
       "harga": 45000,
       "ket": "",
       "warna": "biru",
-      "momen": []
+      "momen": [
+       "budget"
+      ]
      }
     ],
     "lain": [],
     "ukuran": "Tiny Mini – Mini",
     "bestseller": false,
+    "tagline": "",
     "tampil": true
    },
    {
@@ -811,6 +820,7 @@ const KATEGORI = [
     "lain": [],
     "ukuran": "Tiny Mini",
     "bestseller": false,
+    "tagline": "",
     "tampil": true
    }
   ]
@@ -834,7 +844,7 @@ const KATEGORI = [
       "ket": "kolokium",
       "warna": "ungu",
       "momen": [
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -843,7 +853,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "hijau",
       "momen": [
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -852,7 +862,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "pink",
       "momen": [
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -861,7 +871,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "peach",
       "momen": [
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -870,7 +880,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "putih",
       "momen": [
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -879,7 +889,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "hijau",
       "momen": [
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -888,7 +898,7 @@ const KATEGORI = [
       "ket": "kolokium",
       "warna": "peach",
       "momen": [
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -897,7 +907,7 @@ const KATEGORI = [
       "ket": "kolokium",
       "warna": "pink",
       "momen": [
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -906,7 +916,7 @@ const KATEGORI = [
       "ket": "kolokium",
       "warna": "merah",
       "momen": [
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -915,7 +925,7 @@ const KATEGORI = [
       "ket": "kolokium",
       "warna": "ungu",
       "momen": [
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -924,7 +934,7 @@ const KATEGORI = [
       "ket": "kolokium",
       "warna": "hijau",
       "momen": [
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -933,13 +943,14 @@ const KATEGORI = [
       "ket": "kolokium",
       "warna": "biru",
       "momen": [
-       "wisuda"
+       "budget"
       ]
      }
     ],
     "lain": [],
     "ukuran": "Small",
     "bestseller": false,
+    "tagline": "Best for graduation dan sahabat dekat.",
     "tampil": true
    },
    {
@@ -953,8 +964,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "coklat",
       "momen": [
-       "ultah",
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -963,8 +973,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "pink",
       "momen": [
-       "ultah",
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -973,8 +982,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "hitam",
       "momen": [
-       "ultah",
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -983,8 +991,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "hitam",
       "momen": [
-       "ultah",
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -993,8 +1000,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "peach",
       "momen": [
-       "ultah",
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -1003,8 +1009,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "merah",
       "momen": [
-       "ultah",
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -1013,8 +1018,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "ungu",
       "momen": [
-       "ultah",
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -1023,8 +1027,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "coklat",
       "momen": [
-       "ultah",
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -1033,8 +1036,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "pink",
       "momen": [
-       "ultah",
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -1043,8 +1045,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "merah",
       "momen": [
-       "ultah",
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -1053,8 +1054,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "pink",
       "momen": [
-       "ultah",
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -1063,14 +1063,14 @@ const KATEGORI = [
       "ket": "",
       "warna": "coklat",
       "momen": [
-       "ultah",
-       "wisuda"
+       "budget"
       ]
      }
     ],
     "lain": [],
     "ukuran": "Small – Medium",
     "bestseller": false,
+    "tagline": "Hadiah ulang tahun yang bikin senyum lebar.",
     "tampil": true
    },
    {
@@ -1084,9 +1084,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "biru",
       "momen": [
-       "natal",
-       "ultah",
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -1095,9 +1093,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "pink",
       "momen": [
-       "natal",
-       "ultah",
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -1106,9 +1102,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "merah",
       "momen": [
-       "natal",
-       "ultah",
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -1117,9 +1111,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "biru",
       "momen": [
-       "natal",
-       "ultah",
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -1128,9 +1120,7 @@ const KATEGORI = [
       "ket": "large",
       "warna": "biru",
       "momen": [
-       "natal",
-       "ultah",
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -1139,9 +1129,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "merah",
       "momen": [
-       "natal",
-       "ultah",
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -1150,9 +1138,7 @@ const KATEGORI = [
       "ket": "large",
       "warna": "pink",
       "momen": [
-       "natal",
-       "ultah",
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -1161,9 +1147,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "pink",
       "momen": [
-       "natal",
-       "ultah",
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -1172,9 +1156,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "pink",
       "momen": [
-       "natal",
-       "ultah",
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -1183,15 +1165,14 @@ const KATEGORI = [
       "ket": "",
       "warna": "pink",
       "momen": [
-       "natal",
-       "ultah",
-       "wisuda"
+       "budget"
       ]
      }
     ],
     "lain": [],
     "ukuran": "Medium – Large",
     "bestseller": false,
+    "tagline": "Lebih besar, lebih banyak, lebih seru.",
     "tampil": true
    },
    {
@@ -1249,6 +1230,7 @@ const KATEGORI = [
     ],
     "ukuran": "Large",
     "bestseller": false,
+    "tagline": "Untuk si pecinta ngemil yang pantas dimanja.",
     "tampil": true
    }
   ]
@@ -1272,7 +1254,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "pink",
       "momen": [
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -1281,13 +1263,14 @@ const KATEGORI = [
       "ket": "",
       "warna": "pink",
       "momen": [
-       "wisuda"
+       "budget"
       ]
      }
     ],
     "lain": [],
     "ukuran": "Small – Medium",
     "bestseller": false,
+    "tagline": "",
     "tampil": true
    },
    {
@@ -1419,6 +1402,7 @@ const KATEGORI = [
     "lain": [],
     "ukuran": "Medium – Large",
     "bestseller": false,
+    "tagline": "",
     "tampil": true
    },
    {
@@ -1467,6 +1451,7 @@ const KATEGORI = [
     "lain": [],
     "ukuran": "Large",
     "bestseller": false,
+    "tagline": "",
     "tampil": true
    }
   ]
@@ -1490,7 +1475,7 @@ const KATEGORI = [
       "ket": "wisuda",
       "warna": "hitam",
       "momen": [
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -1499,7 +1484,7 @@ const KATEGORI = [
       "ket": "wisuda",
       "warna": "coklat",
       "momen": [
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -1508,7 +1493,7 @@ const KATEGORI = [
       "ket": "wisuda",
       "warna": "putih",
       "momen": [
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -1517,7 +1502,7 @@ const KATEGORI = [
       "ket": "wisuda",
       "warna": "hitam",
       "momen": [
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -1526,7 +1511,7 @@ const KATEGORI = [
       "ket": "boneka x edelweis",
       "warna": "hijau",
       "momen": [
-       "wisuda"
+       "budget"
       ]
      },
      {
@@ -1542,6 +1527,7 @@ const KATEGORI = [
     "lain": [],
     "ukuran": "Small – Medium",
     "bestseller": false,
+    "tagline": "",
     "tampil": true
    },
    {
@@ -1592,6 +1578,7 @@ const KATEGORI = [
     ],
     "ukuran": "Medium",
     "bestseller": false,
+    "tagline": "",
     "tampil": true
    },
    {
@@ -1604,50 +1591,41 @@ const KATEGORI = [
       "harga": 0,
       "ket": "",
       "warna": "pink",
-      "momen": [
-       "wisuda"
-      ]
+      "momen": []
      },
      {
       "src": "foto/boneka-boneka-custom-2.jpg",
       "harga": 0,
       "ket": "",
       "warna": "pink",
-      "momen": [
-       "wisuda"
-      ]
+      "momen": []
      },
      {
       "src": "foto/boneka-boneka-custom-3.jpg",
       "harga": 0,
       "ket": "",
       "warna": "coklat",
-      "momen": [
-       "wisuda"
-      ]
+      "momen": []
      },
      {
       "src": "foto/boneka-boneka-custom-4.jpg",
       "harga": 0,
       "ket": "",
       "warna": "hitam",
-      "momen": [
-       "wisuda"
-      ]
+      "momen": []
      },
      {
       "src": "foto/boneka-boneka-custom-5.jpg",
       "harga": 0,
       "ket": "",
       "warna": "hitam",
-      "momen": [
-       "wisuda"
-      ]
+      "momen": []
      }
     ],
     "lain": [],
     "ukuran": "Small – Medium",
     "bestseller": false,
+    "tagline": "",
     "tampil": true
    }
   ]
@@ -1791,6 +1769,7 @@ const KATEGORI = [
     ],
     "ukuran": "Small – Large",
     "bestseller": false,
+    "tagline": "",
     "tampil": true
    }
   ]
@@ -1813,50 +1792,41 @@ const KATEGORI = [
       "harga": 0,
       "ket": "makeup",
       "warna": "putih",
-      "momen": [
-       "ultah"
-      ]
+      "momen": []
      },
      {
       "src": "foto/custom-custom-bouquet-2.jpg",
       "harga": 0,
       "ket": "photocard",
       "warna": "ungu",
-      "momen": [
-       "ultah"
-      ]
+      "momen": []
      },
      {
       "src": "foto/custom-custom-bouquet-3.jpg",
       "harga": 0,
       "ket": "photocard",
       "warna": "hijau",
-      "momen": [
-       "ultah"
-      ]
+      "momen": []
      },
      {
       "src": "foto/custom-custom-bouquet-4.jpg",
       "harga": 0,
       "ket": "photocard",
       "warna": "hitam",
-      "momen": [
-       "ultah"
-      ]
+      "momen": []
      },
      {
       "src": "foto/custom-custom-bouquet-5.jpg",
       "harga": 0,
       "ket": "rokok",
       "warna": "hitam",
-      "momen": [
-       "ultah"
-      ]
+      "momen": []
      }
     ],
     "lain": [],
     "ukuran": "Small – Large",
     "bestseller": false,
+    "tagline": "",
     "tampil": true
    }
   ]
@@ -1880,7 +1850,7 @@ const KATEGORI = [
       "ket": "",
       "warna": "putih",
       "momen": [
-       "sorry"
+       "budget"
       ]
      },
      {
@@ -1941,6 +1911,7 @@ const KATEGORI = [
     "lain": [],
     "ukuran": "Medium",
     "bestseller": false,
+    "tagline": "",
     "tampil": true
    }
   ]
@@ -2069,6 +2040,7 @@ const KATEGORI = [
     ],
     "ukuran": "Medium – Large",
     "bestseller": false,
+    "tagline": "",
     "tampil": true
    }
   ]
