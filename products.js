@@ -95,7 +95,9 @@ const MOMEN = [
   "emoji": "💐",
   "tanggal": "12-22",
   "warnaDulu": [],
-  "maks": 10
+  "maks": 10,
+  "utamaJudul": "",
+  "utamaUrut": []
  },
  {
   "id": "natal",
@@ -105,7 +107,9 @@ const MOMEN = [
   "warnaDulu": [
    "merah"
   ],
-  "maks": 10
+  "maks": 10,
+  "utamaJudul": "",
+  "utamaUrut": []
  },
  {
   "id": "ultah",
@@ -113,7 +117,9 @@ const MOMEN = [
   "emoji": "🎂",
   "tanggal": null,
   "warnaDulu": [],
-  "maks": 10
+  "maks": 10,
+  "utamaJudul": "",
+  "utamaUrut": []
  },
  {
   "id": "sorry",
@@ -121,7 +127,9 @@ const MOMEN = [
   "emoji": "🥺",
   "tanggal": null,
   "warnaDulu": [],
-  "maks": 10
+  "maks": 10,
+  "utamaJudul": "",
+  "utamaUrut": []
  },
  {
   "id": "wisuda",
@@ -129,7 +137,15 @@ const MOMEN = [
   "emoji": "🎓",
   "tanggal": null,
   "warnaDulu": [],
-  "maks": 10
+  "maks": 10,
+  "utamaJudul": "🧸 Pilihan utama: Buket Boneka Wisuda",
+  "utamaUrut": [
+   "foto/boneka-boneka-80k-100k-1.jpg",
+   "foto/boneka-boneka-80k-100k-2.jpg",
+   "foto/boneka-boneka-80k-100k-3.jpg",
+   "foto/boneka-boneka-115k-155k-2.jpg",
+   "foto/boneka-boneka-115k-155k-3.jpg"
+  ]
  },
  {
   "id": "budget",
@@ -137,7 +153,9 @@ const MOMEN = [
   "emoji": "💸",
   "tanggal": null,
   "warnaDulu": [],
-  "maks": 0
+  "maks": 0,
+  "utamaJudul": "",
+  "utamaUrut": []
  }
 ];
 
@@ -164,7 +182,8 @@ const KATEGORI = [
       "warna": "biru",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-2.jpg",
@@ -173,7 +192,8 @@ const KATEGORI = [
       "warna": "biru",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-3.jpg",
@@ -182,7 +202,8 @@ const KATEGORI = [
       "warna": "peach",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-4.jpg",
@@ -191,7 +212,8 @@ const KATEGORI = [
       "warna": "pink",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-5.jpg",
@@ -200,7 +222,8 @@ const KATEGORI = [
       "warna": "putih",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-6.jpg",
@@ -209,7 +232,8 @@ const KATEGORI = [
       "warna": "hitam",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-7.jpg",
@@ -218,7 +242,8 @@ const KATEGORI = [
       "warna": "pink",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-8.jpg",
@@ -227,7 +252,8 @@ const KATEGORI = [
       "warna": "pink",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-9.jpg",
@@ -236,7 +262,8 @@ const KATEGORI = [
       "warna": "putih",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-10.jpg",
@@ -245,7 +272,8 @@ const KATEGORI = [
       "warna": "hitam",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-11.jpg",
@@ -254,7 +282,8 @@ const KATEGORI = [
       "warna": "peach",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-12.jpg",
@@ -263,7 +292,8 @@ const KATEGORI = [
       "warna": "peach",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-13.jpg",
@@ -272,7 +302,8 @@ const KATEGORI = [
       "warna": "hijau",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-14.jpg",
@@ -281,7 +312,8 @@ const KATEGORI = [
       "warna": "pink",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-15.jpg",
@@ -290,7 +322,8 @@ const KATEGORI = [
       "warna": "pink",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-16.jpg",
@@ -299,7 +332,8 @@ const KATEGORI = [
       "warna": "pink",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      }
     ],
     "lain": [],
@@ -320,7 +354,8 @@ const KATEGORI = [
       "warna": "putih",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-95k-130k-2.jpg",
@@ -329,7 +364,8 @@ const KATEGORI = [
       "warna": "pink",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-95k-130k-3.jpg",
@@ -340,7 +376,8 @@ const KATEGORI = [
        "ibu",
        "natal",
        "sorry"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-95k-130k-4.jpg",
@@ -351,7 +388,8 @@ const KATEGORI = [
        "ibu",
        "natal",
        "sorry"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-95k-130k-5.jpg",
@@ -362,7 +400,8 @@ const KATEGORI = [
        "ibu",
        "natal",
        "sorry"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-95k-130k-6.jpg",
@@ -373,7 +412,8 @@ const KATEGORI = [
        "ibu",
        "natal",
        "sorry"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-95k-130k-7.jpg",
@@ -384,7 +424,8 @@ const KATEGORI = [
        "ibu",
        "natal",
        "sorry"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-95k-130k-8.jpg",
@@ -394,7 +435,8 @@ const KATEGORI = [
       "momen": [
        "ibu",
        "natal"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-95k-130k-9.jpg",
@@ -405,7 +447,8 @@ const KATEGORI = [
        "ibu",
        "natal",
        "sorry"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-95k-130k-10.jpg",
@@ -415,7 +458,8 @@ const KATEGORI = [
       "momen": [
        "ibu",
        "natal"
-      ]
+      ],
+      "utama": []
      }
     ],
     "lain": [],
@@ -438,7 +482,8 @@ const KATEGORI = [
        "ibu",
        "natal",
        "sorry"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-2.jpg",
@@ -448,7 +493,8 @@ const KATEGORI = [
       "momen": [
        "ibu",
        "natal"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-3.jpg",
@@ -459,7 +505,8 @@ const KATEGORI = [
        "ibu",
        "natal",
        "sorry"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-4.jpg",
@@ -470,7 +517,8 @@ const KATEGORI = [
        "ibu",
        "natal",
        "sorry"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-5.jpg",
@@ -481,7 +529,8 @@ const KATEGORI = [
        "ibu",
        "natal",
        "sorry"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-6.jpg",
@@ -492,7 +541,8 @@ const KATEGORI = [
        "ibu",
        "natal",
        "sorry"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-7.jpg",
@@ -502,7 +552,8 @@ const KATEGORI = [
       "momen": [
        "ibu",
        "natal"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-8.jpg",
@@ -513,7 +564,8 @@ const KATEGORI = [
        "ibu",
        "natal",
        "sorry"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-9.jpg",
@@ -524,7 +576,8 @@ const KATEGORI = [
        "ibu",
        "natal",
        "sorry"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-10.jpg",
@@ -535,7 +588,8 @@ const KATEGORI = [
        "ibu",
        "natal",
        "sorry"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-11.jpg",
@@ -546,7 +600,8 @@ const KATEGORI = [
        "ibu",
        "natal",
        "sorry"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-12.jpg",
@@ -557,7 +612,8 @@ const KATEGORI = [
        "ibu",
        "natal",
        "sorry"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-13.jpg",
@@ -568,7 +624,8 @@ const KATEGORI = [
        "ibu",
        "natal",
        "sorry"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-14.jpg",
@@ -578,7 +635,8 @@ const KATEGORI = [
       "momen": [
        "ibu",
        "natal"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/artificial-bouquet-145k-180k-15.jpg",
@@ -589,7 +647,8 @@ const KATEGORI = [
        "ibu",
        "natal",
        "sorry"
-      ]
+      ],
+      "utama": []
      }
     ],
     "lain": [],
@@ -612,7 +671,8 @@ const KATEGORI = [
        "ibu",
        "natal",
        "sorry"
-      ]
+      ],
+      "utama": []
      }
     ],
     "lain": [],
@@ -631,56 +691,64 @@ const KATEGORI = [
       "harga": 0,
       "ket": "",
       "warna": "pink",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/artificial-round-bouquet-butterfly-2.jpg",
       "harga": 0,
       "ket": "",
       "warna": "pink",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/artificial-round-bouquet-butterfly-3.jpg",
       "harga": 0,
       "ket": "",
       "warna": "pink",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/artificial-round-bouquet-butterfly-4.jpg",
       "harga": 0,
       "ket": "",
       "warna": "biru",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/artificial-round-bouquet-butterfly-5.jpg",
       "harga": 0,
       "ket": "",
       "warna": "ungu",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/artificial-round-bouquet-butterfly-6.jpg",
       "harga": 0,
       "ket": "",
       "warna": "pink",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/artificial-round-bouquet-butterfly-7.jpg",
       "harga": 0,
       "ket": "",
       "warna": "kuning",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/artificial-round-bouquet-butterfly-8.jpg",
       "harga": 0,
       "ket": "",
       "warna": "pink",
-      "momen": []
+      "momen": [],
+      "utama": []
      }
     ],
     "lain": [
@@ -713,7 +781,8 @@ const KATEGORI = [
       "warna": "pink",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/mini-mini-single-20k-45k-2.jpg",
@@ -722,7 +791,8 @@ const KATEGORI = [
       "warna": "putih",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/mini-mini-single-20k-45k-3.jpg",
@@ -731,7 +801,8 @@ const KATEGORI = [
       "warna": "peach",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/mini-mini-single-20k-45k-4.jpg",
@@ -740,7 +811,8 @@ const KATEGORI = [
       "warna": "merah",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/mini-mini-single-20k-45k-5.jpg",
@@ -749,7 +821,8 @@ const KATEGORI = [
       "warna": "biru",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/mini-mini-single-20k-45k-6.jpg",
@@ -758,7 +831,8 @@ const KATEGORI = [
       "warna": "biru",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/mini-mini-single-20k-45k-7.jpg",
@@ -767,7 +841,8 @@ const KATEGORI = [
       "warna": "biru",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      }
     ],
     "lain": [],
@@ -786,35 +861,40 @@ const KATEGORI = [
       "harga": 0,
       "ket": "",
       "warna": "ungu",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/mini-single-mini-lainnya-2.jpg",
       "harga": 0,
       "ket": "",
       "warna": "putih",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/mini-single-mini-lainnya-3.jpg",
       "harga": 0,
       "ket": "",
       "warna": "pink",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/mini-single-mini-lainnya-4.jpg",
       "harga": 0,
       "ket": "",
       "warna": "biru",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/mini-single-mini-lainnya-5.jpg",
       "harga": 0,
       "ket": "",
       "warna": "biru",
-      "momen": []
+      "momen": [],
+      "utama": []
      }
     ],
     "lain": [],
@@ -845,7 +925,8 @@ const KATEGORI = [
       "warna": "ungu",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-30k-37k-1.jpg",
@@ -854,7 +935,8 @@ const KATEGORI = [
       "warna": "hijau",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-30k-37k-2.jpg",
@@ -863,7 +945,8 @@ const KATEGORI = [
       "warna": "pink",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-30k-37k-3.jpg",
@@ -872,7 +955,8 @@ const KATEGORI = [
       "warna": "peach",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-30k-37k-4.jpg",
@@ -881,7 +965,8 @@ const KATEGORI = [
       "warna": "putih",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-30k-37k-5.jpg",
@@ -890,7 +975,8 @@ const KATEGORI = [
       "warna": "hijau",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-30k-37k-6.jpg",
@@ -899,7 +985,8 @@ const KATEGORI = [
       "warna": "peach",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-30k-37k-7.jpg",
@@ -908,7 +995,8 @@ const KATEGORI = [
       "warna": "pink",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-30k-37k-8.jpg",
@@ -917,7 +1005,8 @@ const KATEGORI = [
       "warna": "merah",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-30k-37k-9.jpg",
@@ -926,7 +1015,8 @@ const KATEGORI = [
       "warna": "ungu",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-30k-37k-10.jpg",
@@ -935,7 +1025,8 @@ const KATEGORI = [
       "warna": "hijau",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-30k-37k-11.jpg",
@@ -944,7 +1035,8 @@ const KATEGORI = [
       "warna": "biru",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      }
     ],
     "lain": [],
@@ -965,7 +1057,8 @@ const KATEGORI = [
       "warna": "coklat",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-50k-60k-1.jpg",
@@ -974,7 +1067,8 @@ const KATEGORI = [
       "warna": "pink",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-50k-60k-2.jpg",
@@ -983,7 +1077,8 @@ const KATEGORI = [
       "warna": "hitam",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-50k-60k-3.jpg",
@@ -992,7 +1087,8 @@ const KATEGORI = [
       "warna": "hitam",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-50k-60k-4.jpg",
@@ -1001,7 +1097,8 @@ const KATEGORI = [
       "warna": "peach",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-50k-60k-6.jpg",
@@ -1010,7 +1107,8 @@ const KATEGORI = [
       "warna": "merah",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-50k-60k-7.jpg",
@@ -1019,7 +1117,8 @@ const KATEGORI = [
       "warna": "ungu",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-50k-60k-8.jpg",
@@ -1028,7 +1127,8 @@ const KATEGORI = [
       "warna": "coklat",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-50k-60k-9.jpg",
@@ -1037,7 +1137,8 @@ const KATEGORI = [
       "warna": "pink",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-50k-60k-10.jpg",
@@ -1046,7 +1147,8 @@ const KATEGORI = [
       "warna": "merah",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-50k-60k-11.jpg",
@@ -1055,7 +1157,8 @@ const KATEGORI = [
       "warna": "pink",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-50k-60k-12.jpg",
@@ -1064,7 +1167,8 @@ const KATEGORI = [
       "warna": "coklat",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      }
     ],
     "lain": [],
@@ -1085,7 +1189,8 @@ const KATEGORI = [
       "warna": "biru",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-75k-85k-1.jpg",
@@ -1094,7 +1199,8 @@ const KATEGORI = [
       "warna": "pink",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-75k-85k-2.jpg",
@@ -1103,7 +1209,8 @@ const KATEGORI = [
       "warna": "merah",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-75k-85k-3.jpg",
@@ -1112,7 +1219,8 @@ const KATEGORI = [
       "warna": "biru",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-75k-85k-4.jpg",
@@ -1121,7 +1229,8 @@ const KATEGORI = [
       "warna": "biru",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-75k-85k-5.jpg",
@@ -1130,7 +1239,8 @@ const KATEGORI = [
       "warna": "merah",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-75k-85k-6.jpg",
@@ -1139,7 +1249,8 @@ const KATEGORI = [
       "warna": "pink",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-75k-85k-7.jpg",
@@ -1148,7 +1259,8 @@ const KATEGORI = [
       "warna": "pink",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-75k-85k-8.jpg",
@@ -1157,7 +1269,8 @@ const KATEGORI = [
       "warna": "pink",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-75k-85k-9.jpg",
@@ -1166,7 +1279,8 @@ const KATEGORI = [
       "warna": "pink",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      }
     ],
     "lain": [],
@@ -1189,7 +1303,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-115k-145k-1.jpg",
@@ -1200,7 +1315,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-115k-145k-2.jpg",
@@ -1211,7 +1327,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snack-snack-115k-145k-3.jpg",
@@ -1222,7 +1339,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      }
     ],
     "lain": [
@@ -1255,7 +1373,8 @@ const KATEGORI = [
       "warna": "pink",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snackflower-snack-x-flower-65k-2.jpg",
@@ -1264,7 +1383,8 @@ const KATEGORI = [
       "warna": "pink",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      }
     ],
     "lain": [],
@@ -1288,7 +1408,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snackflower-snack-x-flower-100k-125k-2.jpg",
@@ -1300,7 +1421,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snackflower-snack-x-flower-100k-125k-3.jpg",
@@ -1312,7 +1434,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snackflower-snack-x-flower-100k-125k-4.jpg",
@@ -1324,7 +1447,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snackflower-snack-x-flower-100k-125k-5.jpg",
@@ -1336,7 +1460,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snackflower-snack-x-flower-100k-125k-6.jpg",
@@ -1348,7 +1473,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snackflower-snack-x-flower-100k-125k-7.jpg",
@@ -1360,7 +1486,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snackflower-snack-x-flower-100k-125k-8.jpg",
@@ -1372,7 +1499,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snackflower-snack-x-flower-100k-125k-9.jpg",
@@ -1384,7 +1512,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snackflower-snack-x-flower-100k-125k-10.jpg",
@@ -1396,7 +1525,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      }
     ],
     "lain": [],
@@ -1420,7 +1550,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snackflower-snack-x-flower-135k-155k-2.jpg",
@@ -1432,7 +1563,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/snackflower-snack-x-flower-135k-155k-3.jpg",
@@ -1445,7 +1577,8 @@ const KATEGORI = [
        "ultah",
        "sorry",
        "wisuda"
-      ]
+      ],
+      "utama": []
      }
     ],
     "lain": [],
@@ -1475,7 +1608,11 @@ const KATEGORI = [
       "ket": "wisuda",
       "warna": "hitam",
       "momen": [
-       "budget"
+       "budget",
+       "wisuda"
+      ],
+      "utama": [
+       "wisuda"
       ]
      },
      {
@@ -1484,7 +1621,11 @@ const KATEGORI = [
       "ket": "wisuda",
       "warna": "coklat",
       "momen": [
-       "budget"
+       "budget",
+       "wisuda"
+      ],
+      "utama": [
+       "wisuda"
       ]
      },
      {
@@ -1493,7 +1634,11 @@ const KATEGORI = [
       "ket": "wisuda",
       "warna": "putih",
       "momen": [
-       "budget"
+       "budget",
+       "wisuda"
+      ],
+      "utama": [
+       "wisuda"
       ]
      },
      {
@@ -1503,7 +1648,8 @@ const KATEGORI = [
       "warna": "hitam",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/boneka-boneka-80k-100k-5.jpg",
@@ -1512,7 +1658,8 @@ const KATEGORI = [
       "warna": "hijau",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/boneka-boneka-80k-100k-6.jpg",
@@ -1521,7 +1668,8 @@ const KATEGORI = [
       "warna": "putih",
       "momen": [
        "wisuda"
-      ]
+      ],
+      "utama": []
      }
     ],
     "lain": [],
@@ -1542,7 +1690,8 @@ const KATEGORI = [
       "warna": "pink",
       "momen": [
        "wisuda"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/boneka-boneka-115k-155k-2.jpg",
@@ -1550,6 +1699,9 @@ const KATEGORI = [
       "ket": "",
       "warna": "coklat",
       "momen": [
+       "wisuda"
+      ],
+      "utama": [
        "wisuda"
       ]
      },
@@ -1560,6 +1712,9 @@ const KATEGORI = [
       "warna": "biru",
       "momen": [
        "wisuda"
+      ],
+      "utama": [
+       "wisuda"
       ]
      },
      {
@@ -1569,7 +1724,8 @@ const KATEGORI = [
       "warna": "peach",
       "momen": [
        "wisuda"
-      ]
+      ],
+      "utama": []
      }
     ],
     "lain": [
@@ -1591,35 +1747,40 @@ const KATEGORI = [
       "harga": 0,
       "ket": "",
       "warna": "pink",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/boneka-boneka-custom-2.jpg",
       "harga": 0,
       "ket": "",
       "warna": "pink",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/boneka-boneka-custom-3.jpg",
       "harga": 0,
       "ket": "",
       "warna": "coklat",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/boneka-boneka-custom-4.jpg",
       "harga": 0,
       "ket": "",
       "warna": "hitam",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/boneka-boneka-custom-5.jpg",
       "harga": 0,
       "ket": "",
       "warna": "hitam",
-      "momen": []
+      "momen": [],
+      "utama": []
      }
     ],
     "lain": [],
@@ -1653,7 +1814,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/money-money-bouquet-2.jpg",
@@ -1665,7 +1827,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/money-money-bouquet-3.jpg",
@@ -1677,7 +1840,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/money-money-bouquet-4.jpg",
@@ -1689,7 +1853,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/money-money-bouquet-5.jpg",
@@ -1701,7 +1866,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/money-money-bouquet-6.jpg",
@@ -1713,7 +1879,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/money-money-bouquet-7.jpg",
@@ -1725,7 +1892,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/money-money-bouquet-8.jpg",
@@ -1737,7 +1905,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/money-money-bouquet-9.jpg",
@@ -1749,7 +1918,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/money-money-bouquet-10.jpg",
@@ -1761,7 +1931,8 @@ const KATEGORI = [
        "natal",
        "ultah",
        "wisuda"
-      ]
+      ],
+      "utama": []
      }
     ],
     "lain": [
@@ -1792,35 +1963,40 @@ const KATEGORI = [
       "harga": 0,
       "ket": "makeup",
       "warna": "putih",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/custom-custom-bouquet-2.jpg",
       "harga": 0,
       "ket": "photocard",
       "warna": "ungu",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/custom-custom-bouquet-3.jpg",
       "harga": 0,
       "ket": "photocard",
       "warna": "hijau",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/custom-custom-bouquet-4.jpg",
       "harga": 0,
       "ket": "photocard",
       "warna": "hitam",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/custom-custom-bouquet-5.jpg",
       "harga": 0,
       "ket": "rokok",
       "warna": "hitam",
-      "momen": []
+      "momen": [],
+      "utama": []
      }
     ],
     "lain": [],
@@ -1851,7 +2027,8 @@ const KATEGORI = [
       "warna": "putih",
       "momen": [
        "budget"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/dried-dried-flowers-90k-115k-2.jpg",
@@ -1862,7 +2039,8 @@ const KATEGORI = [
        "ibu",
        "natal",
        "sorry"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/dried-dried-flowers-90k-115k-3.jpg",
@@ -1873,7 +2051,8 @@ const KATEGORI = [
        "ibu",
        "natal",
        "sorry"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/dried-dried-flowers-90k-115k-4.jpg",
@@ -1884,7 +2063,8 @@ const KATEGORI = [
        "ibu",
        "natal",
        "sorry"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/dried-dried-flowers-90k-115k-5.jpg",
@@ -1894,7 +2074,8 @@ const KATEGORI = [
       "momen": [
        "ibu",
        "natal"
-      ]
+      ],
+      "utama": []
      },
      {
       "src": "foto/dried-dried-flowers-90k-115k-6.jpg",
@@ -1905,7 +2086,8 @@ const KATEGORI = [
        "ibu",
        "natal",
        "sorry"
-      ]
+      ],
+      "utama": []
      }
     ],
     "lain": [],
@@ -1934,105 +2116,120 @@ const KATEGORI = [
       "harga": 135000,
       "ket": "2 mawar + krisan + pikok",
       "warna": "ungu",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-2.jpg",
       "harga": 135000,
       "ket": "2 mawar + krisan + pikok",
       "warna": "putih",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-3.jpg",
       "harga": 0,
       "ket": "",
       "warna": "pink",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-4.jpg",
       "harga": 0,
       "ket": "",
       "warna": "biru",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-5.jpg",
       "harga": 0,
       "ket": "",
       "warna": "putih",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-6.jpg",
       "harga": 0,
       "ket": "",
       "warna": "peach",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-7.jpg",
       "harga": 0,
       "ket": "",
       "warna": "pink",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-8.jpg",
       "harga": 0,
       "ket": "",
       "warna": "pink",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-9.jpg",
       "harga": 0,
       "ket": "",
       "warna": "ungu",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-10.jpg",
       "harga": 0,
       "ket": "",
       "warna": "putih",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-11.jpg",
       "harga": 0,
       "ket": "",
       "warna": "putih",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-12.jpg",
       "harga": 0,
       "ket": "",
       "warna": "pink",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-13.jpg",
       "harga": 0,
       "ket": "",
       "warna": "kuning",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-14.jpg",
       "harga": 0,
       "ket": "",
       "warna": "pink",
-      "momen": []
+      "momen": [],
+      "utama": []
      },
      {
       "src": "foto/fresh-contoh-fresh-flower-15.jpg",
       "harga": 0,
       "ket": "",
       "warna": "coklat",
-      "momen": []
+      "momen": [],
+      "utama": []
      }
     ],
     "lain": [

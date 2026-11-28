@@ -82,6 +82,7 @@ h2{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:700;color:v
 .tile .n{font-weight:600;font-size:13.5px;line-height:1.3}
 .tile .price{font-size:19px}
 .tile .order{margin-top:auto;padding:6px}
+.uth{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--rose-d);margin:18px 0 -4px}
 .order:hover{background:var(--wa);color:#fff}
 .size{align-self:flex-start;font:inherit;font-size:11.5px;font-weight:600;color:var(--rose-d);background:var(--blush);border:0;border-radius:999px;padding:3px 10px;cursor:pointer;margin:2px 0}
 .sgnote{font-size:12.5px;color:#8a5200;background:#fff4e5;border:1px solid #f6dcb3;border-radius:12px;padding:9px 12px;margin:4px 0 6px}
@@ -332,12 +333,18 @@ function setMomen(id){
   var list=[];
   kat.forEach(function(k){k.produk.filter(function(p){return p.tampil!==false}).forEach(function(p){(p.foto||[]).forEach(function(f){
     if((f.momen||[]).indexOf(id)>=0)list.push({k:k,p:p,f:f})})})});
+  var utama=[];
+  if(m.utamaJudul){utama=list.filter(function(x){return (x.f.utama||[]).indexOf(id)>=0});
+    utama.sort(function(a,b){return m.utamaUrut.indexOf(a.f.src)-m.utamaUrut.indexOf(b.f.src)});
+    list=list.filter(function(x){return utama.indexOf(x)<0&&x.k.id!=='boneka'})}
   var pref=m.warnaDulu||[];
   list.sort(function(a,b){return (pref.indexOf(b.f.warna)>=0)-(pref.indexOf(a.f.warna)>=0)});
-  if(m.maks){var grp=[],seen={};list.forEach(function(x){var key=x.k.id+'|'+x.p.nama;if(!seen[key]){seen[key]=[];grp.push(seen[key])}seen[key].push(x)});
-    var out=[];for(var r=0;out.length<m.maks&&grp.some(function(g){return g[r]});r++)grp.forEach(function(g){if(g[r]&&out.length<m.maks)out.push(g[r])});list=out}
-  n.innerHTML=(m.maks?'Rekomendasi ':'')+list.length+' pilihan '+(m.maks?'untuk ':'')+m.emoji+' '+esc(m.label)+'. <a data-mom="">Kembali ke semua katalog</a>';n.classList.add('on');
-  v.innerHTML='<div class="mgrid">'+list.map(function(x){return tileHTML(x.k,x.p,x.f,x.k.judul,' — untuk '+m.label)}).join('')+'</div>';
+  var maks=m.maks?m.maks-utama.length:0;
+  if(maks){var grp=[],seen={};list.forEach(function(x){var key=x.k.id+'|'+x.p.nama;if(!seen[key]){seen[key]=[];grp.push(seen[key])}seen[key].push(x)});
+    var out=[];for(var r=0;out.length<maks&&grp.some(function(g){return g[r]});r++)grp.forEach(function(g){if(g[r]&&out.length<maks)out.push(g[r])});list=out}
+  n.innerHTML=(m.maks?'Rekomendasi ':'')+(list.length+utama.length)+' pilihan '+(m.maks?'untuk ':'')+m.emoji+' '+esc(m.label)+'. <a data-mom="">Kembali ke semua katalog</a>';n.classList.add('on');
+  var tl=function(a){return '<div class="mgrid">'+a.map(function(x){return tileHTML(x.k,x.p,x.f,x.k.judul,' — untuk '+m.label)}).join('')+'</div>'};
+  v.innerHTML=utama.length?'<h3 class="uth">'+esc(m.utamaJudul)+'</h3>'+tl(utama)+(list.length?'<h3 class="uth">Pilihan lain untuk '+esc(m.label)+'</h3>'+tl(list):''):tl(list);
   v.classList.add('on');kv.style.display='none';
 }
 document.addEventListener('click',function(e){var b=e.target.closest('[data-mom]');if(!b)return;e.preventDefault();setMomen(b.dataset.mom);var t=document.querySelector('.momt');if(t)window.scrollTo({top:t.getBoundingClientRect().top+window.scrollY-160,behavior:'smooth'})});
