@@ -86,8 +86,8 @@ const KATEGORI = [
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-4.jpg",
-      "harga": 70000,
-      "ket": "5 tangkai + lampu"
+      "harga": 75000,
+      "ket": "7 tangkai"
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-5.jpg",
@@ -97,7 +97,7 @@ const KATEGORI = [
      {
       "src": "foto/artificial-bouquet-65k-85k-6.jpg",
       "harga": 75000,
-      "ket": "7 tangkai"
+      "ket": ""
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-7.jpg",
@@ -107,7 +107,7 @@ const KATEGORI = [
      {
       "src": "foto/artificial-bouquet-65k-85k-8.jpg",
       "harga": 75000,
-      "ket": ""
+      "ket": "rose"
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-9.jpg",
@@ -116,41 +116,36 @@ const KATEGORI = [
      },
      {
       "src": "foto/artificial-bouquet-65k-85k-10.jpg",
-      "harga": 75000,
-      "ket": "rose"
-     },
-     {
-      "src": "foto/artificial-bouquet-65k-85k-11.jpg",
       "harga": 80000,
       "ket": "2 sunflower"
      },
      {
-      "src": "foto/artificial-bouquet-65k-85k-12.jpg",
+      "src": "foto/artificial-bouquet-65k-85k-11.jpg",
       "harga": 80000,
       "ket": ""
      },
      {
-      "src": "foto/artificial-bouquet-65k-85k-13.jpg",
+      "src": "foto/artificial-bouquet-65k-85k-12.jpg",
       "harga": 80000,
       "ket": "5 tangkai + lampu"
      },
      {
-      "src": "foto/artificial-bouquet-65k-85k-14.jpg",
+      "src": "foto/artificial-bouquet-65k-85k-13.jpg",
       "harga": 80000,
       "ket": ""
      },
      {
-      "src": "foto/artificial-bouquet-65k-85k-15.jpg",
+      "src": "foto/artificial-bouquet-65k-85k-14.jpg",
       "harga": 80000,
       "ket": "pretty"
      },
      {
-      "src": "foto/artificial-bouquet-65k-85k-16.jpg",
+      "src": "foto/artificial-bouquet-65k-85k-15.jpg",
       "harga": 85000,
       "ket": "butterfly"
      },
      {
-      "src": "foto/artificial-bouquet-65k-85k-17.jpg",
+      "src": "foto/artificial-bouquet-65k-85k-16.jpg",
       "harga": 85000,
       "ket": ""
      }
@@ -1202,12 +1197,12 @@ const WARNA = [
   "judul": "Tema Pink",
   "kode": "#f4b6c8",
   "foto": [
-   "foto/artificial-bouquet-65k-85k-5.jpg",
+   "foto/artificial-bouquet-65k-85k-4.jpg",
+   "foto/artificial-bouquet-65k-85k-7.jpg",
    "foto/artificial-bouquet-65k-85k-8.jpg",
-   "foto/artificial-bouquet-65k-85k-9.jpg",
+   "foto/artificial-bouquet-65k-85k-14.jpg",
    "foto/artificial-bouquet-65k-85k-15.jpg",
    "foto/artificial-bouquet-65k-85k-16.jpg",
-   "foto/artificial-bouquet-65k-85k-17.jpg",
    "foto/artificial-bouquet-95k-130k-2.jpg",
    "foto/artificial-bouquet-95k-130k-3.jpg",
    "foto/artificial-bouquet-95k-130k-5.jpg",
@@ -1298,8 +1293,8 @@ const WARNA = [
   "kode": "#f6c3a1",
   "foto": [
    "foto/artificial-bouquet-65k-85k-3.jpg",
+   "foto/artificial-bouquet-65k-85k-11.jpg",
    "foto/artificial-bouquet-65k-85k-12.jpg",
-   "foto/artificial-bouquet-65k-85k-13.jpg",
    "foto/artificial-bouquet-145k-180k-9.jpg",
    "foto/mini-mini-single-20k-45k-3.jpg",
    "foto/snack-snack-30k-37k-3.jpg",
@@ -1331,7 +1326,7 @@ const WARNA = [
   "judul": "Tema Hijau / Sage",
   "kode": "#9cc5a8",
   "foto": [
-   "foto/artificial-bouquet-65k-85k-14.jpg",
+   "foto/artificial-bouquet-65k-85k-13.jpg",
    "foto/snack-snack-30k-37k-1.jpg",
    "foto/snack-snack-30k-37k-5.jpg",
    "foto/snack-snack-30k-37k-10.jpg",
@@ -1401,8 +1396,8 @@ const WARNA = [
   "judul": "Tema Putih / Cream",
   "kode": "#f3ede2",
   "foto": [
-   "foto/artificial-bouquet-65k-85k-6.jpg",
-   "foto/artificial-bouquet-65k-85k-10.jpg",
+   "foto/artificial-bouquet-65k-85k-5.jpg",
+   "foto/artificial-bouquet-65k-85k-9.jpg",
    "foto/artificial-bouquet-95k-130k-1.jpg",
    "foto/artificial-bouquet-95k-130k-9.jpg",
    "foto/mini-mini-single-20k-45k-2.jpg",
@@ -1455,9 +1450,8 @@ const WARNA = [
   "judul": "Tema Hitam / Abu",
   "kode": "#55575c",
   "foto": [
-   "foto/artificial-bouquet-65k-85k-4.jpg",
-   "foto/artificial-bouquet-65k-85k-7.jpg",
-   "foto/artificial-bouquet-65k-85k-11.jpg",
+   "foto/artificial-bouquet-65k-85k-6.jpg",
+   "foto/artificial-bouquet-65k-85k-10.jpg",
    "foto/artificial-bouquet-95k-130k-8.jpg",
    "foto/artificial-bouquet-95k-130k-10.jpg",
    "foto/snack-snack-50k-60k-2.jpg",
